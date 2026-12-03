@@ -2,6 +2,17 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 03 Dec 2026, 02:54 PM IST - 4 new job(s)
+
+### Anywhere / other (4)
+
+- **LinkedIn**: [Software Engineer - Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) - Bengaluru KA India - 2+ yrs
+- **Omnissa**: [Software Engineer (Backend Engineer)](https://omnissa.wd501.myworkdayjobs.com/en-US/Omnissa_External_Career_Site/job/Bengaluru-India/Software-Engineer--Backend-Engineer-_R-101758) - Bengaluru, India ; India - 2-10 yrs
+- **Omnissa**: [Software Engineering - Professional 3](https://omnissa.wd501.myworkdayjobs.com/en-US/Omnissa_External_Career_Site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-3_R-102564) - USA-CA-Office-Mountain View ; United States of America - 2+ yrs
+- **Extreme Networks**: [Resident Engineer](https://jobs.lever.co/extremenetworks/3aeb5ab3-5407-464a-be6a-7419e80849fd) - Canada ; Canada - exp not stated
+
+---
+
 ## 03 Dec 2026, 02:11 PM IST - 447 new job(s)
 
 ### Anywhere / other (447)
