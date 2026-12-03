@@ -1,0 +1,875 @@
+{
+  "my_years": 1,
+  "fit_slack": 1,
+  "stretch_years": 1,
+  "min_required_years": 0,
+  "send_unknown_experience": true,
+  "accept_all_locations": true,
+  "include_remote": true,
+  "preferred_locations": [
+    "pune"
+  ],
+  "acceptable_locations": [
+    "hyderabad",
+    "bengaluru",
+    "bangalore",
+    "mumbai",
+    "navi mumbai",
+    "thane"
+  ],
+  "allow_generic_india": true,
+  "other_india_cities": [
+    "chennai",
+    "delhi",
+    "gurgaon",
+    "gurugram",
+    "noida",
+    "kolkata",
+    "ahmedabad",
+    "kochi",
+    "coimbatore",
+    "jaipur",
+    "chandigarh",
+    "indore",
+    "thiruvananthapuram",
+    "trivandrum",
+    "nagpur",
+    "lucknow",
+    "bhubaneswar",
+    "mohali"
+  ],
+  "include_title_regex": "(software (development |dev )?engineer|\\bsde\\b|\\bsde[- ]?(1|i|2|ii)\\b|backend|back-end|full[- ]?stack|front[- ]?end|\\bui engineer\\b|web developer|web engineer|react|javascript|typescript|\\bjava developer\\b|application (developer|engineer)|member of technical staff|\\bmts\\b|platform engineer|associate (software )?engineer|graduate engineer|ai engineer|agent engineer|\\bengineer\\b|\\bdeveloper\\b)",
+  "exclude_title_regex": "(\\bintern(ship)?s?\\b|\\bco-?op\\b|\\bsenior\\b|\\bsr\\.?\\b|\\bstaff\\b|\\blead\\b|\\bprincipal\\b|distinguished|\\bdirector\\b|\\bmanager\\b|\\barchitect\\b|\\bvp\\b|vice president|head of|\\bsdet\\b|in test|test engineer|\\bqa\\b|quality|data scientist|\\bsales\\b|security analyst|gpu|cuda|firmware|driver|embedded|autosar|vlsi|fpga|asic|silicon|hardware|automotive|drive ?os|tegra|kernel|mainframe|cobol|as400|\\.net|dotnet|\\bc#\\b|abap|sap basis|robotics|verification|developer advocate|developer technology|technical program|solutions? engineer|support engineer|\\bandroid\\b|\\bios\\b|\\bmobile\\b|python developer|python engineer)",
+  "senior_title_regex": "(\\bsenior\\b|\\bsr\\b)",
+  "fresher_desc_regex": "$^",
+  "companies": [
+    {
+      "name": "Rubrik",
+      "ats": "greenhouse",
+      "slug": "rubrik"
+    },
+    {
+      "name": "Zscaler",
+      "ats": "greenhouse",
+      "slug": "zscaler"
+    },
+    {
+      "name": "Cloudflare",
+      "ats": "greenhouse",
+      "slug": "cloudflare"
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "slug": "databricks"
+    },
+    {
+      "name": "MongoDB",
+      "ats": "greenhouse",
+      "slug": "mongodb"
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "slug": "okta"
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "slug": "elastic"
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "slug": "twilio"
+    },
+    {
+      "name": "Adobe",
+      "ats": "workday",
+      "host": "adobe.wd5.myworkdayjobs.com",
+      "tenant": "adobe",
+      "site": "external_experienced",
+      "search": "software engineer"
+    },
+    {
+      "name": "Salesforce",
+      "ats": "workday",
+      "host": "salesforce.wd12.myworkdayjobs.com",
+      "tenant": "salesforce",
+      "site": "External_Career_Site",
+      "search": "software engineer"
+    },
+    {
+      "name": "Mastercard",
+      "ats": "workday",
+      "host": "mastercard.wd1.myworkdayjobs.com",
+      "tenant": "mastercard",
+      "site": "CorporateCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Nutanix",
+      "ats": "workday",
+      "host": "nutanix.wd1.myworkdayjobs.com",
+      "tenant": "nutanix",
+      "site": "Nutanix",
+      "search": "software engineer",
+      "enabled": false
+    },
+    {
+      "name": "Autodesk",
+      "ats": "workday",
+      "host": "autodesk.wd1.myworkdayjobs.com",
+      "tenant": "autodesk",
+      "site": "Ext",
+      "search": "software engineer"
+    },
+    {
+      "name": "NVIDIA",
+      "ats": "workday",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "search": "software engineer"
+    },
+    {
+      "name": "Broadcom (VMware)",
+      "ats": "workday",
+      "host": "broadcom.wd1.myworkdayjobs.com",
+      "tenant": "broadcom",
+      "site": "External_Career",
+      "search": "software engineer"
+    },
+    {
+      "name": "Red Hat",
+      "ats": "workday",
+      "host": "redhat.wd5.myworkdayjobs.com",
+      "tenant": "redhat",
+      "site": "Jobs",
+      "search": "software engineer"
+    },
+    {
+      "name": "Qualcomm",
+      "ats": "workday",
+      "host": "qualcomm.wd12.myworkdayjobs.com",
+      "tenant": "qualcomm",
+      "site": "External",
+      "search": "software engineer",
+      "enabled": false,
+      "note": "Workday board returns 0 postings; no readable feed found. Use Qualcomm's own alerts"
+    },
+    {
+      "name": "Intel",
+      "ats": "workday",
+      "host": "intel.wd1.myworkdayjobs.com",
+      "tenant": "intel",
+      "site": "External",
+      "search": "software engineer"
+    },
+    {
+      "name": "AMD",
+      "ats": "workday",
+      "host": "amd.wd1.myworkdayjobs.com",
+      "tenant": "amd",
+      "site": "AMD",
+      "search": "software engineer",
+      "enabled": false
+    },
+    {
+      "name": "Fiserv",
+      "ats": "workday",
+      "host": "fiserv.wd5.myworkdayjobs.com",
+      "tenant": "fiserv",
+      "site": "EXT",
+      "search": "software engineer"
+    },
+    {
+      "name": "FIS",
+      "ats": "workday",
+      "host": "fis.wd5.myworkdayjobs.com",
+      "tenant": "fis",
+      "site": "SearchJobs",
+      "search": "software engineer"
+    },
+    {
+      "name": "Druva",
+      "ats": "greenhouse",
+      "slug": "druva"
+    },
+    {
+      "name": "Walmart",
+      "ats": "workday",
+      "host": "walmart.wd5.myworkdayjobs.com",
+      "tenant": "walmart",
+      "site": "WalmartExternal",
+      "searches": [
+        "software engineer III Bengaluru",
+        "software engineer III backend",
+        "software engineer Bengaluru",
+        "software engineer Pune",
+        "software engineer Hyderabad"
+      ],
+      "enabled": false
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "slug": "airbnb"
+    },
+    {
+      "name": "Figma",
+      "ats": "greenhouse",
+      "slug": "figma"
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "slug": "coinbase"
+    },
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "slug": "stripe"
+    },
+    {
+      "name": "Groww",
+      "ats": "greenhouse",
+      "slug": "groww"
+    },
+    {
+      "name": "Thoughtworks",
+      "ats": "greenhouse",
+      "slug": "thoughtworks",
+      "enabled": false,
+      "note": "Greenhouse board returns 404 (moved or closed)"
+    },
+    {
+      "name": "Meesho",
+      "ats": "lever",
+      "slug": "meesho"
+    },
+    {
+      "name": "CRED",
+      "ats": "lever",
+      "slug": "cred"
+    },
+    {
+      "name": "CrowdStrike",
+      "ats": "workday",
+      "host": "crowdstrike.wd5.myworkdayjobs.com",
+      "tenant": "crowdstrike",
+      "site": "crowdstrikecareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Workday",
+      "ats": "workday",
+      "host": "workday.wd5.myworkdayjobs.com",
+      "tenant": "workday",
+      "site": "Workday",
+      "search": "software engineer"
+    },
+    {
+      "name": "BlackRock",
+      "ats": "workday",
+      "host": "blackrock.wd1.myworkdayjobs.com",
+      "tenant": "blackrock",
+      "site": "BlackRock_Professional",
+      "search": "software engineer"
+    },
+    {
+      "name": "UiPath",
+      "ats": "workday",
+      "host": "uipath.wd5.myworkdayjobs.com",
+      "tenant": "uipath",
+      "site": "UiPath_External_Careers",
+      "search": "software engineer",
+      "enabled": false
+    },
+    {
+      "name": "Snowflake",
+      "ats": "workday",
+      "host": "snowflake.wd1.myworkdayjobs.com",
+      "tenant": "snowflake",
+      "site": "Snowflake",
+      "search": "software engineer",
+      "enabled": false
+    },
+    {
+      "name": "Target",
+      "ats": "workday",
+      "host": "target.wd5.myworkdayjobs.com",
+      "tenant": "target",
+      "site": "targetcareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "DoorDash India",
+      "ats": "greenhouse",
+      "slug": "doordashindia"
+    },
+    {
+      "name": "New Relic",
+      "ats": "greenhouse",
+      "slug": "newrelic"
+    },
+    {
+      "name": "Motive",
+      "ats": "greenhouse",
+      "slug": "gomotive"
+    },
+    {
+      "name": "Notion",
+      "ats": "ashby",
+      "slug": "notion"
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "slug": "supabase"
+    },
+    {
+      "name": "HPE",
+      "ats": "workday",
+      "host": "hpe.wd5.myworkdayjobs.com",
+      "tenant": "hpe",
+      "site": "Jobsathpe",
+      "search": "software engineer"
+    },
+    {
+      "name": "Wells Fargo",
+      "ats": "workday",
+      "host": "wf.wd1.myworkdayjobs.com",
+      "tenant": "wf",
+      "site": "WellsFargoJobs",
+      "search": "software engineer"
+    },
+    {
+      "name": "Kaseya",
+      "ats": "greenhouse",
+      "slug": "kaseya"
+    },
+    {
+      "name": "GoDaddy",
+      "ats": "greenhouse",
+      "slug": "godaddy"
+    },
+    {
+      "name": "Pure Storage",
+      "ats": "greenhouse",
+      "slug": "purestorage"
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "slug": "datadog"
+    },
+    {
+      "name": "Veeam",
+      "ats": "greenhouse",
+      "slug": "veeamsoftware",
+      "eu": true,
+      "enabled": false
+    },
+    {
+      "name": "Deutsche Bank",
+      "ats": "workday",
+      "host": "db.wd3.myworkdayjobs.com",
+      "tenant": "db",
+      "site": "DBWebsite",
+      "search": "software engineer"
+    },
+    {
+      "name": "Amdocs",
+      "ats": "eightfold",
+      "host": "jobs.amdocs.com",
+      "domain": "amdocs.com",
+      "search": "software engineer",
+      "location": "India",
+      "enabled": false
+    },
+    {
+      "name": "BP",
+      "ats": "workday",
+      "host": "bpinternational.wd3.myworkdayjobs.com",
+      "tenant": "bpinternational",
+      "site": "bpCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Glean",
+      "ats": "greenhouse",
+      "slug": "gleanwork"
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "slug": "gitlab"
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "slug": "samsara"
+    },
+    {
+      "name": "Worldpay",
+      "ats": "workday",
+      "host": "worldpay.wd5.myworkdayjobs.com",
+      "tenant": "worldpay",
+      "site": "Worldpay_External_Careers_Site",
+      "search": "software engineer"
+    },
+    {
+      "name": "Barclays",
+      "ats": "workday",
+      "host": "barclays.wd3.myworkdayjobs.com",
+      "tenant": "barclays",
+      "site": "External_Career_Site_Barclays",
+      "search": "software engineer"
+    },
+    {
+      "name": "Sarvam AI",
+      "ats": "ashby",
+      "slug": "sarvam"
+    },
+    {
+      "name": "Arcesium",
+      "ats": "greenhouse",
+      "slug": "arcesiumllc"
+    },
+    {
+      "name": "Telnyx",
+      "ats": "greenhouse",
+      "slug": "telnyx54"
+    },
+    {
+      "name": "Visa",
+      "ats": "workday",
+      "host": "visa.wd5.myworkdayjobs.com",
+      "tenant": "visa",
+      "site": "Visa",
+      "search": "software engineer"
+    },
+    {
+      "name": "Arista",
+      "ats": "smartrecruiters",
+      "slug": "aristanetworks"
+    },
+    {
+      "name": "Addepar",
+      "ats": "greenhouse",
+      "slug": "addepar1"
+    },
+    {
+      "name": "6sense",
+      "ats": "greenhouse",
+      "slug": "6sense"
+    },
+    {
+      "name": "Entrata",
+      "ats": "lever",
+      "slug": "entrata"
+    },
+    {
+      "name": "Atlassian",
+      "ats": "atlassian"
+    },
+    {
+      "name": "Apple",
+      "ats": "apple",
+      "searches": [
+        "software engineer",
+        "machine learning engineer",
+        "backend engineer"
+      ],
+      "max_pages": 5
+    },
+    {
+      "name": "DigitalOcean",
+      "ats": "greenhouse",
+      "slug": "digitalocean98"
+    },
+    {
+      "name": "PhonePe",
+      "ats": "smartrecruiters",
+      "slug": "PHONEPELIMITED"
+    },
+    {
+      "name": "ServiceNow",
+      "ats": "smartrecruiters",
+      "slug": "ServiceNow"
+    },
+    {
+      "name": "NielsenIQ",
+      "ats": "smartrecruiters",
+      "slug": "NielsenIQ"
+    },
+    {
+      "name": "DeepIntent",
+      "ats": "greenhouse",
+      "slug": "deepintent"
+    },
+    {
+      "name": "PubMatic",
+      "ats": "greenhouse",
+      "slug": "pubmatic"
+    },
+    {
+      "name": "Mindtickle",
+      "ats": "lever",
+      "slug": "mindtickle"
+    },
+    {
+      "name": "Icertis",
+      "ats": "lever",
+      "slug": "icertis",
+      "enabled": false,
+      "note": "Lever board name returns 404; use Icertis's own job alerts"
+    },
+    {
+      "name": "Northern Trust",
+      "ats": "workday",
+      "host": "ntrs.wd1.myworkdayjobs.com",
+      "tenant": "ntrs",
+      "site": "northerntrust",
+      "search": "software engineer"
+    },
+    {
+      "name": "State Street",
+      "ats": "workday",
+      "host": "statestreet.wd1.myworkdayjobs.com",
+      "tenant": "statestreet",
+      "site": "Global",
+      "search": "software engineer"
+    },
+    {
+      "name": "Razorpay",
+      "ats": "greenhouse",
+      "slug": "razorpaysoftwareprivatelimited"
+    },
+    {
+      "name": "InMobi",
+      "ats": "greenhouse",
+      "slug": "inmobi"
+    },
+    {
+      "name": "Netskope",
+      "ats": "greenhouse",
+      "slug": "netskope"
+    },
+    {
+      "name": "Anaplan",
+      "ats": "greenhouse",
+      "slug": "anaplan"
+    },
+    {
+      "name": "Anthropic",
+      "ats": "greenhouse",
+      "slug": "anthropic"
+    },
+    {
+      "name": "Toast",
+      "ats": "greenhouse",
+      "slug": "toast"
+    },
+    {
+      "name": "Yugabyte",
+      "ats": "greenhouse",
+      "slug": "yugabyte"
+    },
+    {
+      "name": "GHX",
+      "ats": "greenhouse",
+      "slug": "globalhealthcareexchangeinc"
+    },
+    {
+      "name": "Redwood Software",
+      "ats": "greenhouse",
+      "slug": "redwoodsoftware"
+    },
+    {
+      "name": "Scopely",
+      "ats": "greenhouse",
+      "slug": "scopely"
+    },
+    {
+      "name": "Fanatics Commerce",
+      "ats": "greenhouse",
+      "slug": "fanaticscommerce"
+    },
+    {
+      "name": "Veeva",
+      "ats": "lever",
+      "slug": "veeva"
+    },
+    {
+      "name": "Extreme Networks",
+      "ats": "lever",
+      "slug": "extremenetworks"
+    },
+    {
+      "name": "LinkedIn",
+      "ats": "smartrecruiters",
+      "slug": "LinkedIn3"
+    },
+    {
+      "name": "Dell",
+      "ats": "workday",
+      "host": "dell.wd1.myworkdayjobs.com",
+      "tenant": "dell",
+      "site": "External",
+      "search": "software engineer",
+      "enabled": false,
+      "note": "Workday returns HTTP 422 for this board; use Dell's own job alerts"
+    },
+    {
+      "name": "Omnissa",
+      "ats": "workday",
+      "host": "omnissa.wd501.myworkdayjobs.com",
+      "tenant": "omnissa",
+      "site": "Omnissa_External_Career_Site",
+      "search": "software engineer"
+    },
+    {
+      "name": "Lloyds Banking Group",
+      "ats": "workday",
+      "host": "lbg.wd3.myworkdayjobs.com",
+      "tenant": "lbg",
+      "site": "Lloyds_Technology_Centre",
+      "search": "software engineer"
+    },
+    {
+      "name": "The Hartford",
+      "ats": "workday",
+      "host": "thehartford.wd5.myworkdayjobs.com",
+      "tenant": "thehartford",
+      "site": "Careers_External",
+      "search": "software engineer"
+    },
+    {
+      "name": "Vanguard",
+      "ats": "workday",
+      "host": "vanguard.wd5.myworkdayjobs.com",
+      "tenant": "vanguard",
+      "site": "vanguard_external",
+      "search": "software engineer"
+    },
+    {
+      "name": "Nationwide India",
+      "ats": "workday",
+      "host": "nationwide.wd1.myworkdayjobs.com",
+      "tenant": "nationwide",
+      "site": "Nationwide_Career_India",
+      "search": "software engineer"
+    },
+    {
+      "name": "Duck Creek",
+      "ats": "workday",
+      "host": "duckcreek.wd1.myworkdayjobs.com",
+      "tenant": "duckcreek",
+      "site": "duckcreekcareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Roche",
+      "ats": "workday",
+      "host": "roche.wd3.myworkdayjobs.com",
+      "tenant": "roche",
+      "site": "Roche-ext",
+      "search": "software engineer"
+    },
+    {
+      "name": "Micron",
+      "ats": "workday",
+      "host": "micron.wd1.myworkdayjobs.com",
+      "tenant": "micron",
+      "site": "External",
+      "search": "software engineer"
+    },
+    {
+      "name": "Micron (Eightfold)",
+      "ats": "eightfold",
+      "host": "careers.micron.com",
+      "domain": "micron.com",
+      "search": "software engineer",
+      "location": "India",
+      "enabled": false,
+      "note": "Eightfold feed blocks automated requests (403); the Micron Workday entry works"
+    },
+    {
+      "name": "Commvault",
+      "ats": "greenhouse",
+      "slug": "commvault"
+    },
+    {
+      "name": "Conga",
+      "ats": "greenhouse",
+      "slug": "conga"
+    },
+    {
+      "name": "Onit",
+      "ats": "lever",
+      "slug": "onit"
+    },
+    {
+      "name": "Coupa",
+      "ats": "lever",
+      "slug": "coupa"
+    },
+    {
+      "name": "QAD",
+      "ats": "smartrecruiters",
+      "slug": "QADInc"
+    },
+    {
+      "name": "Nasdaq",
+      "ats": "workday",
+      "host": "nasdaq.wd1.myworkdayjobs.com",
+      "tenant": "nasdaq",
+      "site": "Global_External_Site",
+      "search": "software engineer"
+    },
+    {
+      "name": "Rockwell Automation",
+      "ats": "workday",
+      "host": "rockwellautomation.wd1.myworkdayjobs.com",
+      "tenant": "rockwellautomation",
+      "site": "External_Rockwell_Automation",
+      "search": "software engineer"
+    },
+    {
+      "name": "JioStar",
+      "ats": "workday",
+      "host": "jiostar.wd102.myworkdayjobs.com",
+      "tenant": "jiostar",
+      "site": "JioStar",
+      "search": "software engineer"
+    },
+    {
+      "name": "ISS STOXX",
+      "ats": "workday",
+      "host": "issgovernance.wd1.myworkdayjobs.com",
+      "tenant": "issgovernance",
+      "site": "ISScareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Morningstar",
+      "ats": "workday",
+      "host": "morningstar.wd5.myworkdayjobs.com",
+      "tenant": "morningstar",
+      "site": "morningstar",
+      "search": "software engineer"
+    },
+    {
+      "name": "TSYS (Global Payments)",
+      "ats": "workday",
+      "host": "tsys.wd1.myworkdayjobs.com",
+      "tenant": "tsys",
+      "site": "TSYS",
+      "search": "software engineer"
+    },
+    {
+      "name": "Veradigm",
+      "ats": "workday",
+      "host": "veradigm.wd12.myworkdayjobs.com",
+      "tenant": "veradigm",
+      "site": "VR",
+      "search": "software engineer"
+    },
+    {
+      "name": "Light & Wonder",
+      "ats": "workday",
+      "host": "lnw.wd5.myworkdayjobs.com",
+      "tenant": "lnw",
+      "site": "LightWonderExternalCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "comScore",
+      "ats": "workday",
+      "host": "comscore.wd5.myworkdayjobs.com",
+      "tenant": "comscore",
+      "site": "external",
+      "search": "software engineer"
+    },
+    {
+      "name": "Citi",
+      "ats": "eightfold_pcsx",
+      "host": "citi.eightfold.ai",
+      "domain": "citi.com",
+      "search": "software engineer",
+      "locations": [
+        "Pune",
+        "Hyderabad",
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "max_pages": 4
+    },
+    {
+      "name": "Cohere Health",
+      "ats": "greenhouse",
+      "slug": "coherehealth"
+    },
+    {
+      "name": "Schrodinger",
+      "ats": "greenhouse",
+      "slug": "schrdinger"
+    },
+    {
+      "name": "LPL Financial",
+      "ats": "workday",
+      "host": "lplfinancial.wd1.myworkdayjobs.com",
+      "tenant": "lplfinancial",
+      "site": "India_Ext",
+      "search": "software engineer"
+    },
+    {
+      "name": "Sanofi",
+      "ats": "workday",
+      "host": "sanofi.wd3.myworkdayjobs.com",
+      "tenant": "sanofi",
+      "site": "SanofiCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Medtronic",
+      "ats": "workday",
+      "host": "medtronic.wd1.myworkdayjobs.com",
+      "tenant": "medtronic",
+      "site": "MedtronicCareers",
+      "search": "software engineer"
+    },
+    {
+      "name": "GE Vernova",
+      "ats": "workday",
+      "host": "gevernova.wd5.myworkdayjobs.com",
+      "tenant": "gevernova",
+      "site": "Vernova_ExternalSite",
+      "search": "software engineer"
+    },
+    {
+      "name": "Qualys",
+      "ats": "workday",
+      "host": "qualys.wd5.myworkdayjobs.com",
+      "tenant": "qualys",
+      "site": "Careers",
+      "search": "software engineer"
+    },
+    {
+      "name": "Charles Schwab",
+      "ats": "sitemap_jobs",
+      "host": "www.schwabjobs.com",
+      "cities": [
+        "hyderabad",
+        "bengaluru",
+        "pune",
+        "mumbai"
+      ],
+      "country": "India"
+    }
+  ],
+  "heartbeat": true,
+  "min_gap_hours": 5
+}
