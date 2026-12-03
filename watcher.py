@@ -40,7 +40,7 @@ STATE_PATH = HERE / "seen.json"
 LOG_PATH = HERE / "jobs_log.md"
 STATUS_PATH = HERE / "status.md"
 LOG_HEADER = "# Job openings log\n\nNewest run first. Each section lists the NEW openings found in that run.\n\n"
-MAX_FIRST_RUN = 100
+MAX_EVAL_PER_RUN = 120   # detail-fetch at most this many NEW jobs per run; defer the rest (keeps runs inside the CI time limit)
 STATS = []
 DETAILS = []   # one row per source for status.md: (name, ats, ok, listed, matched, seconds, note)
 
@@ -165,7 +165,7 @@ def write_status(errors, n_new):
 
 # ---------- Pipeline ----------
 SOURCE_TIMEOUT = 150      # seconds: hard limit for one company's whole read
-RUN_BUDGET = 1260         # seconds (21 min): stop starting new sources after this, so the run always finishes
+RUN_BUDGET = 960         # seconds (21 min): stop starting new sources after this, so the run always finishes
 
 
 def _with_timeout(fn, seconds, *args):
@@ -255,7 +255,7 @@ def evaluate(job, cfg):
     desc, extra_loc = job.get("desc"), None
     if desc is None:
         try:
-            desc, extra_loc = _with_timeout(fetch_detail, 60, job["cfg"], job)
+            desc, extra_loc = _with_timeout(fetch_detail, 30, job["cfg"], job)
         except Exception as e:
             desc = ""
             print(f"[warn] detail fetch failed for {job['company']} {job['title']}: {e}", file=sys.stderr)
@@ -336,8 +336,18 @@ def main():
     seen = set(seen or [])
     new = [j for j in results if j["key"] not in seen]
 
+    # Bound per-run work: detail-fetching every new job is the slow part, and with an open
+    # ("anywhere") search the new set can be hundreds on a cold start. Evaluate at most
+    # MAX_EVAL_PER_RUN new jobs and defer the rest (leave them unseen) so later runs pick them
+    # up. This keeps every run inside the GitHub Actions time limit; the backlog drains over a
+    # few runs, then it is steady-state incremental.
+    to_eval, deferred = new[:MAX_EVAL_PER_RUN], new[MAX_EVAL_PER_RUN:]
+    deferred_keys = {j["key"] for j in deferred}
+    if deferred:
+        print(f"[info] {len(new)} new; evaluating {len(to_eval)} this run, deferring {len(deferred)} to the next run")
+
     keep = []
-    for j in new:
+    for j in to_eval:
         ok, reason = evaluate(j, cfg)
         if ok:
             keep.append(j)
@@ -353,22 +363,19 @@ def main():
         footer = (f"\n\n{len(errors)} source(s) failed: " + ", ".join(n for n, _ in errors)
                   + ". Details: status.md in the repo.")
     if keep:
-        to_send = keep
-        if first_run and len(keep) > MAX_FIRST_RUN:
-            to_send = sorted(keep, key=lambda j: (j["loc_rank"], {"fit": 0, "unknown": 1}.get(j["exp_label"], 2)))[:MAX_FIRST_RUN]
-            print(f"[info] first run: sent {MAX_FIRST_RUN} of {len(keep)}; rest marked seen")
-        delivered = notify(format_message(to_send, cfg) + (footer if first_run else ""), f"{len(to_send)} new job openings")
+        delivered = notify(format_message(keep, cfg) + (footer if first_run else ""), f"{len(keep)} new job openings")
         if not delivered:
             print("[error] notification FAILED. Jobs are NOT marked as seen, so the next run retries.", file=sys.stderr)
             write_status(errors, len(keep))
             sys.exit(1)
         write_log(keep, cfg)
-    elif _heartbeat_due(cfg):
+    elif _heartbeat_due(cfg) and not deferred:
         notify(f"Job watcher ran OK: {len(STATS)} sources read, no new matching jobs." + footer, "Job watcher: no new jobs")
     else:
-        print("No new matching jobs.")
+        print(f"{len(deferred)} new jobs deferred to next run." if deferred else "No new matching jobs.")
     write_status(errors, len(keep))
-    seen.update(j["key"] for j in results)
+    # Mark seen everything we read EXCEPT the deferred jobs, so they are retried next run.
+    seen.update(j["key"] for j in results if j["key"] not in deferred_keys)
     save_state(seen)
 
 
