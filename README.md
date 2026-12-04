@@ -13,11 +13,12 @@ Everything below is the original author's README (India-first behaviour) kept fo
 Checks company job boards twice a day (8 AM and 8 PM IST; GitHub can start runs a few hours late) and
 reports only NEW openings that are:
 
-- in India: Pune first, then Hyderabad / Bengaluru / Mumbai, or "Remote (India)". A plain "Remote" role is
-  listed under "Remote (verify India eligibility)" only if its description mentions India
-  (`"include_remote": false` turns this off)
-- SDE2-style backend / AI roles (no lead, staff, principal, frontend, mobile, hardware, fresher, intern or
-  "associate" roles)
+- in India: Hyderabad / Bengaluru / Gurugram / Noida first, then Pune, then any other India city or
+  "Remote (India)". A plain "Remote" role is listed under "Remote (verify India eligibility)" only if its
+  description mentions India (`"include_remote": false` turns this off)
+- SDE1 / entry-level and mid roles: backend, full-stack AND frontend/React (SDE1, SDE-1, Associate,
+  Graduate, Junior, New Grad all kept). Excludes senior, staff, lead, principal, manager, intern, QA/SDET,
+  mobile/iOS/Android and hardware roles
 - within your experience (`my_years` in `config.json`; a role passes if its minimum years is at most
   `my_years + fit_slack`). Experience is read from the description, title and URL. If a posting doesn't
   state it, it is sent as "exp not stated".
