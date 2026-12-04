@@ -85,7 +85,7 @@ def _md_link(title, url):
 def write_log(jobs, cfg, label=None):
     """Put a new section of job links at the top of jobs_log.md (newest first)."""
     now = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y, %I:%M %p IST")
-    groups = {0: "Pune", 1: "Hyderabad / Bengaluru / Mumbai", 2: "India, city not stated / Remote (India)", 3: "Multiple locations (check)",
+    groups = {0: "Hyderabad / Bengaluru / Gurugram / Noida", 1: "Pune", 2: "Other India / Remote (India)", 3: "Multiple locations (check)",
               4: "Remote (verify India eligibility)", 5: "Anywhere / other"}
     order = {"fit": 0, "unknown": 1}
     lines = [f"## {now} - {label or str(len(jobs)) + ' new job(s)'}", ""]
