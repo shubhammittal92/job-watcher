@@ -2,6 +2,28 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 04 Dec 2026, 07:12 PM IST - 15 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (15)
+
+- **HPE**: [Advanced Services Consulting Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Advanced-Services-Consulting-Engineer_1211259) - Bengaluru - 2+ yrs
+- **HPE**: [Software Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer_1211943-2) - Bengaluru - 2+ yrs
+- **HPE**: [Software Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer_1211366-2) - Bengaluru - 2-4 yrs
+- **HPE**: [Software Engineer 2](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer-2_1214507-2) - Bengaluru - 2-4 yrs
+- **HPE**: [Software Engineer II](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer-II_1217744-2) - Bengaluru - 2-4 yrs
+- **HPE**: [Systems/Software Engineer - (Networking, Linux, C, C++)](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer----Networking--Linux--C--C---_1217653-2) - Bengaluru - 2-4 yrs
+- **Sarvam AI**: [Software Development Engineer 3 - Data Infrastructure](https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343) - Bengaluru - 2-5 yrs
+- **HPE**: [Advanced Services Consulting Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Advanced-Services-Consulting-Engineer_1213229-2) - Bengaluru - exp not stated
+- **HPE**: [Lab Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Lab-Engineer_1216124-1) - Bengaluru - exp not stated
+- **HPE**: [Resident Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Resident-Engineer_1216857-2) - Hyderabad / Bengaluru - exp not stated
+- **HPE**: [System/Software Engineer](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1216386-2) - Bengaluru - exp not stated
+- **HPE**: [Systems Software Developer – OS, Filesystem](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Developer---OS--Filesystem_1208209-2) - Bengaluru - exp not stated
+- **HPE**: [Systems/Software Engineer II (Platform diagnostics software development)](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer-II--Platform-diagnostics-software-development-_1212958-3) - Bengaluru - exp not stated
+- **HPE**: [Systems/Software Engineer II - Platforms Developer (MacSec, Timing, Optics)](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer-II---Platforms-Developer--MacSec--Timing--Optics-_1218144-2) - Bengaluru - exp not stated
+- **New Relic**: [Software Engineer 1](https://job-boards.greenhouse.io/newrelic/jobs/5467941008) - Hyderabad - exp not stated
+
+---
+
 ## 04 Dec 2026, 12:54 PM IST - 12 new job(s)
 
 ### Anywhere / other (12)
