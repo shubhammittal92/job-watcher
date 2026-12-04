@@ -2,6 +2,25 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 04 Dec 2026, 12:54 PM IST - 12 new job(s)
+
+### Anywhere / other (12)
+
+- **Coinbase**: [Cyber Defense & Response Engineer](https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388) - Remote - USA - 2+ yrs
+- **Coinbase**: [Software Engineer](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) - Remote - USA - 1-3 yrs
+- **Databricks**: [Associate Forward Deployed Engineer (FDE) ](https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002) - Remote - Brazil; Sao Paulo, Brazil - 2+ yrs
+- **Rubrik**: [Software Engineer - Enterprise Apps](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) - Bangalore - 2+ yrs
+- **Twilio**: [Software Engineer, Platform Access (L2)](https://job-boards.greenhouse.io/twilio/jobs/8026211) - Remote - US - 1-2 yrs
+- **Cloudflare**: [Zero Day Engineer](https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199) - Hybrid - exp not stated
+- **Databricks**: [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002) - Remote - Brazil; Sao Paulo, Brazil - exp not stated
+- **GitLab**: [Backend Engineer, Trusted Agentic Development](https://job-boards.greenhouse.io/gitlab/jobs/8935315002) - Remote, Poland - exp not stated
+- **GitLab**: [Threat Research Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8867649002) - Bangalore, India - exp not stated
+- **NielsenIQ**: [Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)](https://jobs.smartrecruiters.com/NielsenIQ/744000165021209) - Pune MH India - exp not stated
+- **Pure Storage**: [Technical Service Engineer, Portworx](https://job-boards.greenhouse.io/purestorage/jobs/8437985) - Bangalore, India - exp not stated
+- **Sarvam AI**: [Backend Engineer - API Team](https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b) - Bengaluru - exp not stated
+
+---
+
 ## 03 Dec 2026, 02:54 PM IST - 4 new job(s)
 
 ### Anywhere / other (4)

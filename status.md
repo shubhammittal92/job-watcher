@@ -1,9 +1,9 @@
 # Watcher status
 
-Last run: 03 Dec 2026, 03:50 PM IST
-Sources read OK: 59
-Sources failing: 73
-New matching jobs this run: 0
+Last run: 04 Dec 2026, 12:54 PM IST
+Sources read OK: 58
+Sources failing: 74
+New matching jobs this run: 12
 
 ## Failing sources
 
@@ -30,6 +30,7 @@ New matching jobs this run: 0
 - **Visa**: HTTPError: HTTP Error 429: HTTP 429 from visa.wd5.myworkdayjobs.com; 4 tries
 - **Northern Trust**: HTTPError: HTTP Error 429: HTTP 429 from ntrs.wd1.myworkdayjobs.com; 4 tries
 - **State Street**: HTTPError: HTTP Error 429: HTTP 429 from statestreet.wd1.myworkdayjobs.com; 4 tries
+- **Omnissa**: HTTPError: HTTP Error 429: HTTP 429 from omnissa.wd501.myworkdayjobs.com; 4 tries
 - **Lloyds Banking Group**: HTTPError: HTTP Error 429: HTTP 429 from lbg.wd3.myworkdayjobs.com; 4 tries
 - **The Hartford**: HTTPError: HTTP Error 429: HTTP 429 from thehartford.wd5.myworkdayjobs.com; 4 tries
 - **Vanguard**: HTTPError: HTTP Error 429: HTTP 429 from vanguard.wd5.myworkdayjobs.com; 4 tries
@@ -85,14 +86,14 @@ New matching jobs this run: 0
 
 | Company | Type | Result | Listed | Match | Secs |
 |---|---|---|---|---|---|
-| Adobe | workday | FAIL | - | - | 34.9 |
+| Adobe | workday | FAIL | - | - | 28.6 |
 | Affirm | greenhouse | FAIL | - | - | 0.0 |
-| Autodesk | workday | FAIL | - | - | 28.7 |
-| Barclays | workday | FAIL | - | - | 30.5 |
+| Autodesk | workday | FAIL | - | - | 28.6 |
+| Barclays | workday | FAIL | - | - | 30.6 |
 | BlackRock | workday | FAIL | - | - | 28.6 |
-| BP | workday | FAIL | - | - | 30.6 |
+| BP | workday | FAIL | - | - | 35.6 |
 | Brex | greenhouse | FAIL | - | - | 0.0 |
-| Broadcom (VMware) | workday | FAIL | - | - | 30.2 |
+| Broadcom (VMware) | workday | FAIL | - | - | 28.6 |
 | Chainalysis | lever | FAIL | - | - | 0.0 |
 | Charles Schwab | sitemap_jobs | FAIL | - | - | 0.0 |
 | Citi | eightfold_pcsx | FAIL | - | - | 0.0 |
@@ -102,25 +103,25 @@ New matching jobs this run: 0
 | comScore | workday | FAIL | - | - | 0.0 |
 | Conga | greenhouse | FAIL | - | - | 0.0 |
 | Coupa | lever | FAIL | - | - | 0.0 |
-| CrowdStrike | workday | FAIL | - | - | 30.8 |
-| Deutsche Bank | workday | FAIL | - | - | 30.5 |
+| CrowdStrike | workday | FAIL | - | - | 28.6 |
+| Deutsche Bank | workday | FAIL | - | - | 30.4 |
 | Discord | greenhouse | FAIL | - | - | 0.0 |
 | Dropbox | greenhouse | FAIL | - | - | 0.0 |
 | Duck Creek | workday | FAIL | - | - | 28.6 |
 | FIS | workday | FAIL | - | - | 28.6 |
-| Fiserv | workday | FAIL | - | - | 37.0 |
+| Fiserv | workday | FAIL | - | - | 28.6 |
 | GE Vernova | workday | FAIL | - | - | 0.0 |
 | Grafana Labs | greenhouse | FAIL | - | - | 0.0 |
 | Gusto | greenhouse | FAIL | - | - | 0.0 |
 | Hasura | lever | FAIL | - | - | 0.0 |
-| HPE | workday | FAIL | - | - | 42.9 |
+| HPE | workday | FAIL | - | - | 28.6 |
 | Instacart | greenhouse | FAIL | - | - | 0.0 |
 | Intel | workday | FAIL | - | - | 28.6 |
 | ISS STOXX | workday | FAIL | - | - | 0.0 |
 | JioStar | workday | FAIL | - | - | 0.0 |
 | Light & Wonder | workday | FAIL | - | - | 0.0 |
 | Linear | ashby | FAIL | - | - | 0.0 |
-| Lloyds Banking Group | workday | FAIL | - | - | 37.5 |
+| Lloyds Banking Group | workday | FAIL | - | - | 30.4 |
 | LPL Financial | workday | FAIL | - | - | 0.0 |
 | Mastercard | workday | FAIL | - | - | 28.6 |
 | Medtronic | workday | FAIL | - | - | 0.0 |
@@ -130,18 +131,19 @@ New matching jobs this run: 0
 | Nationwide India | workday | FAIL | - | - | 28.6 |
 | Northern Trust | workday | FAIL | - | - | 28.6 |
 | NVIDIA | workday | FAIL | - | - | 28.6 |
+| Omnissa | workday | FAIL | - | - | 28.7 |
 | Onit | lever | FAIL | - | - | 0.0 |
 | OpenAI | ashby | FAIL | - | - | 0.0 |
 | QAD | smartrecruiters | FAIL | - | - | 0.0 |
 | Qualys | workday | FAIL | - | - | 0.0 |
 | Ramp | ashby | FAIL | - | - | 0.0 |
-| Red Hat | workday | FAIL | - | - | 43.6 |
+| Red Hat | workday | FAIL | - | - | 28.6 |
 | Reddit | greenhouse | FAIL | - | - | 0.0 |
 | Replit | ashby | FAIL | - | - | 0.0 |
 | Robinhood | greenhouse | FAIL | - | - | 0.0 |
-| Roche | workday | FAIL | - | - | 30.5 |
+| Roche | workday | FAIL | - | - | 30.4 |
 | Rockwell Automation | workday | FAIL | - | - | 0.0 |
-| Salesforce | workday | FAIL | - | - | 37.9 |
+| Salesforce | workday | FAIL | - | - | 28.6 |
 | Sanofi | workday | FAIL | - | - | 0.0 |
 | Schrodinger | greenhouse | FAIL | - | - | 0.0 |
 | State Street | workday | FAIL | - | - | 28.6 |
@@ -149,71 +151,70 @@ New matching jobs this run: 0
 | The Hartford | workday | FAIL | - | - | 28.6 |
 | TSYS (Global Payments) | workday | FAIL | - | - | 0.0 |
 | Turing | lever | FAIL | - | - | 0.0 |
-| Vanguard | workday | FAIL | - | - | 28.6 |
+| Vanguard | workday | FAIL | - | - | 30.0 |
 | Vanta | ashby | FAIL | - | - | 0.0 |
 | Veradigm | workday | FAIL | - | - | 0.0 |
 | Vercel | greenhouse | FAIL | - | - | 0.0 |
 | Visa | workday | FAIL | - | - | 28.6 |
 | Warp | ashby | FAIL | - | - | 0.0 |
 | Wells Fargo | workday | FAIL | - | - | 28.6 |
-| Workday | workday | FAIL | - | - | 28.6 |
-| Worldpay | workday | FAIL | - | - | 33.7 |
-| 6sense | greenhouse | OK | 37 | 1 | 0.6 |
-| Addepar | greenhouse | OK | 116 | 8 | 0.1 |
+| Workday | workday | FAIL | - | - | 59.3 |
+| Worldpay | workday | FAIL | - | - | 28.6 |
+| 6sense | greenhouse | OK | 36 | 1 | 0.6 |
+| Addepar | greenhouse | OK | 114 | 8 | 0.1 |
 | Airbnb | greenhouse | OK | 189 | 5 | 0.6 |
-| Anaplan | greenhouse | OK | 134 | 17 | 0.6 |
-| Anthropic | greenhouse | OK | 647 | 95 | 0.6 |
-| Apple | apple | OK | 107 | 41 | 8.4 |
-| Arcesium | greenhouse | OK | 43 | 5 | 0.2 |
-| Arista | smartrecruiters | OK | 24 | 10 | 0.4 |
-| Atlassian | atlassian | OK | 220 | 8 | 0.3 |
-| Cloudflare | greenhouse | OK | 550 | 70 | 0.6 |
-| Coinbase | greenhouse | OK | 258 | 14 | 0.6 |
-| CRED | lever | OK | 12 | 1 | 0.2 |
-| Databricks | greenhouse | OK | 878 | 29 | 0.6 |
-| Datadog | greenhouse | OK | 386 | 3 | 0.6 |
-| DeepIntent | greenhouse | OK | 24 | 6 | 0.1 |
-| DigitalOcean | greenhouse | OK | 119 | 2 | 0.1 |
-| DoorDash India | greenhouse | OK | 14 | 3 | 0.2 |
+| Anaplan | greenhouse | OK | 129 | 15 | 0.6 |
+| Anthropic | greenhouse | OK | 647 | 92 | 0.6 |
+| Apple | apple | OK | 107 | 40 | 9.1 |
+| Arcesium | greenhouse | OK | 43 | 5 | 0.1 |
+| Arista | smartrecruiters | OK | 24 | 10 | 0.3 |
+| Atlassian | atlassian | OK | 214 | 8 | 0.3 |
+| Cloudflare | greenhouse | OK | 540 | 71 | 0.6 |
+| Coinbase | greenhouse | OK | 266 | 16 | 0.6 |
+| CRED | lever | OK | 11 | 1 | 1.1 |
+| Databricks | greenhouse | OK | 854 | 31 | 0.6 |
+| Datadog | greenhouse | OK | 387 | 3 | 0.5 |
+| DeepIntent | greenhouse | OK | 25 | 6 | 0.1 |
+| DigitalOcean | greenhouse | OK | 114 | 2 | 0.1 |
+| DoorDash India | greenhouse | OK | 15 | 3 | 0.1 |
 | Druva | greenhouse | OK | 15 | 0 | 0.1 |
-| Elastic | greenhouse | OK | 364 | 10 | 0.6 |
-| Entrata | lever | OK | 30 | 5 | 1.0 |
-| Extreme Networks | lever | OK | 70 | 5 | 0.2 |
-| Fanatics Commerce | greenhouse | OK | 206 | 2 | 0.6 |
-| Figma | greenhouse | OK | 136 | 15 | 0.6 |
-| GHX | greenhouse | OK | 35 | 2 | 0.6 |
-| GitLab | greenhouse | OK | 242 | 26 | 0.5 |
+| Elastic | greenhouse | OK | 367 | 10 | 0.6 |
+| Entrata | lever | OK | 30 | 5 | 0.3 |
+| Extreme Networks | lever | OK | 69 | 5 | 1.5 |
+| Fanatics Commerce | greenhouse | OK | 208 | 2 | 0.6 |
+| Figma | greenhouse | OK | 135 | 15 | 0.6 |
+| GHX | greenhouse | OK | 34 | 2 | 0.6 |
+| GitLab | greenhouse | OK | 237 | 27 | 0.5 |
 | Glean | greenhouse | OK | 113 | 23 | 0.2 |
-| GoDaddy | greenhouse | OK | 25 | 2 | 0.5 |
-| Groww | greenhouse | OK | 9 | 0 | 0.6 |
-| InMobi | greenhouse | OK | 66 | 5 | 0.6 |
-| Kaseya | greenhouse | OK | 85 | 5 | 0.2 |
-| LinkedIn | smartrecruiters | OK | 48 | 1 | 0.3 |
-| Meesho | lever | OK | 63 | 4 | 0.8 |
-| Mindtickle | lever | OK | 17 | 5 | 0.1 |
-| MongoDB | greenhouse | OK | 430 | 37 | 0.6 |
-| Motive | greenhouse | OK | 191 | 8 | 0.6 |
-| Netskope | greenhouse | OK | 128 | 7 | 0.6 |
-| New Relic | greenhouse | OK | 41 | 1 | 0.5 |
-| NielsenIQ | smartrecruiters | OK | 84 | 5 | 0.7 |
-| Notion | ashby | OK | 178 | 22 | 0.1 |
-| Okta | greenhouse | OK | 364 | 3 | 0.6 |
-| Omnissa | workday | OK | 56 | 11 | 4.4 |
-| PhonePe | smartrecruiters | OK | 177 | 27 | 1.0 |
+| GoDaddy | greenhouse | OK | 27 | 3 | 0.6 |
+| Groww | greenhouse | OK | 9 | 0 | 0.5 |
+| InMobi | greenhouse | OK | 64 | 5 | 0.5 |
+| Kaseya | greenhouse | OK | 87 | 5 | 0.1 |
+| LinkedIn | smartrecruiters | OK | 47 | 1 | 0.3 |
+| Meesho | lever | OK | 61 | 4 | 0.3 |
+| Mindtickle | lever | OK | 17 | 5 | 0.3 |
+| MongoDB | greenhouse | OK | 428 | 37 | 0.6 |
+| Motive | greenhouse | OK | 190 | 8 | 0.6 |
+| Netskope | greenhouse | OK | 130 | 7 | 0.6 |
+| New Relic | greenhouse | OK | 40 | 1 | 0.6 |
+| NielsenIQ | smartrecruiters | OK | 90 | 7 | 0.6 |
+| Notion | ashby | OK | 177 | 23 | 0.1 |
+| Okta | greenhouse | OK | 368 | 3 | 0.6 |
+| PhonePe | smartrecruiters | OK | 175 | 27 | 1.9 |
 | PubMatic | greenhouse | OK | 84 | 0 | 0.6 |
-| Pure Storage | greenhouse | OK | 423 | 47 | 0.6 |
-| Razorpay | greenhouse | OK | 20 | 0 | 0.1 |
+| Pure Storage | greenhouse | OK | 434 | 49 | 0.7 |
+| Razorpay | greenhouse | OK | 16 | 0 | 0.1 |
 | Redwood Software | greenhouse | OK | 41 | 6 | 0.6 |
-| Rubrik | greenhouse | OK | 229 | 13 | 0.2 |
-| Samsara | greenhouse | OK | 297 | 6 | 0.6 |
-| Sarvam AI | ashby | OK | 46 | 11 | 0.1 |
-| Scopely | greenhouse | OK | 165 | 13 | 0.6 |
-| ServiceNow | smartrecruiters | OK | 76 | 1 | 0.5 |
-| Stripe | greenhouse | OK | 760 | 81 | 0.6 |
-| Supabase | ashby | OK | 82 | 34 | 0.6 |
-| Telnyx | greenhouse | OK | 58 | 19 | 0.5 |
-| Toast | greenhouse | OK | 282 | 4 | 0.6 |
-| Twilio | greenhouse | OK | 108 | 13 | 0.6 |
-| Veeva | lever | OK | 882 | 17 | 2.4 |
+| Rubrik | greenhouse | OK | 228 | 14 | 0.4 |
+| Samsara | greenhouse | OK | 298 | 6 | 0.6 |
+| Sarvam AI | ashby | OK | 47 | 12 | 0.2 |
+| Scopely | greenhouse | OK | 158 | 13 | 0.6 |
+| ServiceNow | smartrecruiters | OK | 0 | 0 | 0.2 |
+| Stripe | greenhouse | OK | 761 | 79 | 0.6 |
+| Supabase | ashby | OK | 83 | 33 | 0.6 |
+| Telnyx | greenhouse | OK | 57 | 19 | 0.6 |
+| Toast | greenhouse | OK | 293 | 4 | 0.6 |
+| Twilio | greenhouse | OK | 109 | 16 | 0.6 |
+| Veeva | lever | OK | 887 | 17 | 0.6 |
 | Yugabyte | greenhouse | OK | 19 | 0 | 0.6 |
-| Zscaler | greenhouse | OK | 374 | 9 | 0.5 |
+| Zscaler | greenhouse | OK | 380 | 8 | 0.4 |
