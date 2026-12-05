@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 05 Dec 2026, 04:19 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Salesforce**: [Software Engineering PMTS (Apache, Kafka, Terraform)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744) - Hyderabad - exp not stated
+
+---
+
 ## 05 Dec 2026, 06:41 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
