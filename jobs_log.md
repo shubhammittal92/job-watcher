@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 06 Dec 2026, 02:09 AM IST - 2 new job(s)
+
+### Other India / Remote (India) (2)
+
+- **BlackRock**: [Software Engineer (Python,SQL,React) , Portfolio Management Group, Analyst](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722) - India (city not stated) - 1-3 yrs
+- **The Hartford**: [Amazon Connect Developer](https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/India-GCC-Puppalaguda-Village/Amazon-Connect-Developer_R2625861) - India (city not stated) - exp not stated
+
+---
+
 ## 05 Dec 2026, 04:19 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
