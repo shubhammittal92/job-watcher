@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 05 Dec 2026, 06:41 AM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Intel**: [Software Enabling and Optimization Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Software-Enabling-and-Optimization-Engineer_JR0287256) - Bengaluru - exp not stated
+
+---
+
 ## 04 Dec 2026, 07:12 PM IST - 15 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (15)
