@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 07 Dec 2026, 03:33 AM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Stripe**: [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130876) - Bengaluru - exp not stated
+
+---
+
 ## 06 Dec 2026, 07:04 PM IST - 2 new job(s)
 
 ### Pune (2)
