@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 06 Dec 2026, 07:04 PM IST - 2 new job(s)
+
+### Pune (2)
+
+- **Mastercard**: [Job Title Software Engineer II](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Job-Title-Software-Engineer-II_R-291718) - Pune - exp not stated
+- **Mastercard**: [Software Engineer II (Backend Developer)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer-II--Backend-Developer-_R-274179) - Pune - exp not stated
+
+---
+
 ## 06 Dec 2026, 02:09 AM IST - 2 new job(s)
 
 ### Other India / Remote (India) (2)
