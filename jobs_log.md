@@ -2,6 +2,23 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 08 Dec 2026, 11:59 PM IST - 7 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (5)
+
+- **PhonePe**: [Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138) - Bengaluru - 1-4 yrs
+- **PhonePe**: [Site Reliability Engineer - Big Data (1 to 3 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144) - Bengaluru - 1-3 yrs
+- **Commvault**: [Gainsight Engineer](https://job-boards.greenhouse.io/commvault/jobs/5391562008) - Bengaluru - exp not stated
+- **Salesforce**: [Software Engineering AMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116) - Hyderabad / Bengaluru - exp not stated
+- **Vanguard**: [Application Engineer - III](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Hyderabad-India/Application-Engineer---III_180487) - Hyderabad - exp not stated
+
+### Other India / Remote (India) (2)
+
+- **Elastic**: [Site Reliability Engineer, Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046) - India (city not stated) - exp not stated
+- **NielsenIQ**: [Software Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000165993369) - India (city not stated) - exp not stated
+
+---
+
 ## 08 Dec 2026, 10:44 AM IST - 7 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (2)
