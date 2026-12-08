@@ -2,6 +2,26 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 08 Dec 2026, 10:44 AM IST - 7 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (2)
+
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12478-1) - Bengaluru - exp not stated
+- **JioStar**: [Software Development Engineer II](https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12631) - Bengaluru - exp not stated
+
+### Pune (3)
+
+- **Onit**: [AI Engineer](https://jobs.lever.co/onit/983d3c5d-55d7-4802-9865-80bf58c68bd4) - Pune - exp not stated
+- **Onit**: [AI Engineer](https://jobs.lever.co/onit/a442529d-7dc7-4f89-963c-0a5f63240a9c) - Pune - exp not stated
+- **Onit**: [Data Engineer (Databricks)](https://jobs.lever.co/onit/d34cc41d-9fe1-44f0-b09c-13546974c92e) - Pune - exp not stated
+
+### Other India / Remote (India) (2)
+
+- **Micron**: [Vertical Product Engineer (VPE) - NAND](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Vertical-Product-Engineer--VPE----NAND_JR118589) - India (city not stated) - exp not stated
+- **QAD**: [Apprentice - Engineer](https://jobs.smartrecruiters.com/QADInc/744000161284809) - India (city not stated) - exp not stated
+
+---
+
 ## 07 Dec 2026, 03:33 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
