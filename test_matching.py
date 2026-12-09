@@ -25,20 +25,45 @@ def test_score_weak_unrelated_job():
     assert score < CFG["strong_match_min_score"], (score, skills)
 
 
-def test_norm_key_collapses_reposts():
-    # same role, different ATS ids / level suffix / location string -> same key
-    a = norm_key("Razorpay", "Backend Engineer I", "Bengaluru")
-    b = norm_key("Razorpay", "Backend Engineer II", "Bengaluru")
-    c = norm_key("Razorpay", "Backend Engineer", "Bengaluru")
-    assert a == b == c, (a, b, c)
+def test_score_is_presence_not_frequency():
+    # Java mentioned 10x must not beat Java mentioned once -- scoring is by presence, not count.
+    once = score_job("Software Engineer", "We use Java.", CFG)[0]
+    many = score_job("Software Engineer", "Java Java Java Java Java Java Java Java Java Java", CFG)[0]
+    assert once == many, (once, many)
 
 
-def test_norm_key_keeps_distinct_roles():
-    backend = norm_key("Acme", "Backend Engineer I", "Hyderabad")
-    frontend = norm_key("Acme", "Frontend Engineer I", "Hyderabad")
-    other_city = norm_key("Acme", "Backend Engineer I", "Bengaluru")
-    assert backend != frontend
-    assert backend != other_city
+def test_pct_is_weighted_coverage():
+    # pct = matched weight / total weight, never exceeds 100, independent of shortlist odds.
+    _, pct_all, _ = score_job(
+        "Backend Engineer",
+        "Java backend REST microservices on AWS Lambda S3 with Redis caching, React TypeScript, "
+        "LLM Bedrock RAG, SQL DynamoDB.", CFG)
+    assert pct_all == 100, pct_all
+    _, pct_none, _ = score_job("Office Manager", "Scheduling and facilities.", CFG)
+    assert pct_none == 0, pct_none
+
+
+def test_norm_key_collapses_true_repost():
+    # identical title + location, different ATS id -> same normalized key (caught as repost).
+    a = norm_key("Razorpay", "Backend Engineer", "Bengaluru")
+    b = norm_key("Razorpay", "Backend Engineer", "Bengaluru")
+    assert a == b
+
+
+def test_norm_key_keeps_levels_distinct():
+    assert norm_key("Acme", "Backend Engineer I", "Hyderabad") != norm_key("Acme", "Backend Engineer II", "Hyderabad")
+
+
+def test_norm_key_keeps_seniority_distinct():
+    assert norm_key("Acme", "Backend Engineer", "Hyderabad") != norm_key("Acme", "Senior Backend Engineer", "Hyderabad")
+
+
+def test_norm_key_keeps_manager_distinct():
+    assert norm_key("Acme", "Backend Engineer", "Hyderabad") != norm_key("Acme", "Backend Engineering Manager", "Hyderabad")
+
+
+def test_norm_key_keeps_cities_distinct():
+    assert norm_key("Acme", "Backend Engineer", "Hyderabad") != norm_key("Acme", "Backend Engineer", "Bengaluru")
 
 
 def test_format_message_flags_and_sorts_strong_first():
@@ -55,7 +80,7 @@ def test_format_message_flags_and_sorts_strong_first():
     assert "\u2b50" in msg
     # strong job (B) must appear before the weak job (A) despite worse location rank
     assert msg.index("B: Software Engineer") < msg.index("A: Backend Engineer")
-    assert "Match 56%: Java, AWS / Cloud, Backend / REST APIs" in msg
+    assert "Skill match 56%: Java, AWS / Cloud, Backend / REST APIs" in msg
 
 
 if __name__ == "__main__":
