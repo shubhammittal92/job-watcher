@@ -91,19 +91,23 @@ def parse_experience(text, relaxed=False):
 
 
 def experience_verdict(req, cfg):
-    """Return (label, text); label in fit|stretch|unknown|too_senior|too_junior."""
+    """Return (label, text); label in fit|unknown|too_senior|too_junior.
+
+    Strict cap: a role is excluded if ANY part of its stated requirement exceeds
+    max_required_years (default 2) -- so 1-3, 2-3, 2-4 and 3-5 are all rejected even though their
+    lower bound may be <= 2. fit_slack is deliberately NOT used to widen this cap.
+    """
     me = cfg["my_years"]
+    cap = cfg.get("max_required_years", 2)
     if req is None:
         return "unknown", "not stated"
     lo, hi = req
     txt = f"{lo:g}-{hi:g} yrs" if hi is not None else f"{lo:g}+ yrs"
-    if lo < cfg.get("min_required_years", 2) or (hi is not None and hi < me - 0.5):
+    if lo > cap or (hi is not None and hi > cap):
+        return "too_senior", txt
+    if lo < cfg.get("min_required_years", 0) or (hi is not None and hi < me - 0.5):
         return "too_junior", txt
-    if lo <= me + cfg.get("fit_slack", 0.5):
-        return "fit", txt
-    if lo <= me + cfg.get("stretch_years", 0):
-        return "stretch", txt
-    return "too_senior", txt
+    return "fit", txt
 
 
 # ---------- Relevance scoring (A) ----------
