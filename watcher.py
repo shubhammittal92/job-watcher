@@ -203,7 +203,11 @@ def collect(cfg, verbose=True):
     results, errors, secs = [], {}, {}
     todo = [c for c in cfg["companies"] if c.get("enabled", True) is not False]
     import random
-    random.shuffle(todo)   # Workday throttles in bursts; a fresh order each run gives every company a turn over a day
+    prio = [c for c in todo if c.get("priority")]
+    rest = [c for c in todo if not c.get("priority")]
+    random.shuffle(prio)   # fairness within each group
+    random.shuffle(rest)   # Workday throttles in bursts; a fresh order each run gives every company a turn
+    todo = prio + rest     # priority companies are always read first, never dropped by the time budget or Workday skip
     raw = {}
     start = time.time()
     wd_429 = 0
