@@ -29,8 +29,8 @@ from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
 
-from filters import (MULTI_LOC, classify_location, experience_verdict, parse_experience,  # noqa: F401
-                     slug_text, title_ok)
+from filters import (MULTI_LOC, classify_location, experience_verdict, norm_key,  # noqa: F401
+                     parse_experience, score_job, slug_text, title_ok)
 from notifier import chunk, format_message, notify  # noqa: F401
 from sources import FETCHERS, IMPORT_ERRORS, fetch_detail
 
@@ -253,7 +253,9 @@ def collect(cfg, verbose=True):
         if verbose:
             print(f"[ok] {name}: {len(jobs)} total, {len(matched)} title+location match ({secs[name]:.1f}s)")
         for j in matched:
-            j.update(company=name, key=f"{name}|{j['id']}", cfg=c)
+            loc = classify_location(j["location"], cfg)
+            j.update(company=name, key=f"{name}|{j['id']}",
+                     nkey=norm_key(name, j["title"], loc[1] if loc else ""), cfg=c)
             results.append(j)
     errors = list(errors.items())
     for name, err in errors:
@@ -292,6 +294,9 @@ def evaluate(job, cfg):
         return False, "senior title and experience not stated"
     if label == "unknown" and re.search(cfg.get("fresher_desc_regex", r"$^"), (desc or "").lower()):
         return False, "looks like a fresher / entry-level role"
+    score, pct, skills = score_job(job["title"], desc or "", cfg)
+    job["score"], job["match_pct"], job["match_skills"] = score, pct, skills
+    job["strong"] = score >= cfg.get("strong_match_min_score", 10)
     return True, ""
 
 
@@ -345,7 +350,7 @@ def main():
     seen = load_state()
     first_run = seen is None
     seen = set(seen or [])
-    new = [j for j in results if j["key"] not in seen]
+    new = [j for j in results if j["key"] not in seen and j.get("nkey") not in seen]
 
     # Bound per-run work: detail-fetching every new job is the slow part, and with an open
     # ("anywhere") search the new set can be hundreds on a cold start. Evaluate at most
@@ -386,7 +391,13 @@ def main():
         print(f"{len(deferred)} new jobs deferred to next run." if deferred else "No new matching jobs.")
     write_status(errors, len(keep))
     # Mark seen everything we read EXCEPT the deferred jobs, so they are retried next run.
-    seen.update(j["key"] for j in results if j["key"] not in deferred_keys)
+    # Store both the ATS key and the normalized key so a repost with a new id stays quiet.
+    for j in results:
+        if j["key"] in deferred_keys:
+            continue
+        seen.add(j["key"])
+        if j.get("nkey"):
+            seen.add(j["nkey"])
     save_state(seen)
 
 
