@@ -1088,6 +1088,21 @@
       "name": "Navi",
       "ats": "ashby",
       "slug": "navi"
+    },
+    {
+      "name": "Sigmoid",
+      "ats": "greenhouse",
+      "slug": "sigmoid"
+    },
+    {
+      "name": "Bounce",
+      "ats": "ashby",
+      "slug": "bounce"
+    },
+    {
+      "name": "Porter",
+      "ats": "lever",
+      "slug": "porter"
     }
   ],
   "heartbeat": "daily",
