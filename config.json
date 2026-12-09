@@ -1,8 +1,9 @@
 {
   "my_years": 1,
-  "fit_slack": 1,
+  "fit_slack": 0,
   "stretch_years": 0,
   "min_required_years": 0,
+  "max_required_years": 2,
   "send_unknown_experience": true,
   "accept_all_locations": false,
   "include_remote": true,
