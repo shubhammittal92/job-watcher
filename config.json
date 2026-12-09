@@ -972,5 +972,5 @@
     }
   ],
   "heartbeat": "daily",
-  "min_gap_hours": 2
+  "min_gap_hours": 4
 }
