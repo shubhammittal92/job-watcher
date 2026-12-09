@@ -70,7 +70,8 @@
       "host": "adobe.wd5.myworkdayjobs.com",
       "tenant": "adobe",
       "site": "external_experienced",
-      "search": "software engineer"
+      "search": "software engineer",
+      "priority": true
     },
     {
       "name": "Salesforce",
@@ -78,7 +79,8 @@
       "host": "salesforce.wd12.myworkdayjobs.com",
       "tenant": "salesforce",
       "site": "External_Career_Site",
-      "search": "software engineer"
+      "search": "software engineer",
+      "priority": true
     },
     {
       "name": "Mastercard",
@@ -111,7 +113,8 @@
       "host": "nvidia.wd5.myworkdayjobs.com",
       "tenant": "nvidia",
       "site": "NVIDIAExternalCareerSite",
-      "search": "software engineer"
+      "search": "software engineer",
+      "priority": true
     },
     {
       "name": "Broadcom (VMware)",
@@ -210,12 +213,14 @@
     {
       "name": "Stripe",
       "ats": "greenhouse",
-      "slug": "stripe"
+      "slug": "stripe",
+      "priority": true
     },
     {
       "name": "Groww",
       "ats": "greenhouse",
-      "slug": "groww"
+      "slug": "groww",
+      "priority": true
     },
     {
       "name": "Thoughtworks",
@@ -227,12 +232,14 @@
     {
       "name": "Meesho",
       "ats": "lever",
-      "slug": "meesho"
+      "slug": "meesho",
+      "priority": true
     },
     {
       "name": "CRED",
       "ats": "lever",
-      "slug": "cred"
+      "slug": "cred",
+      "priority": true
     },
     {
       "name": "CrowdStrike",
@@ -453,7 +460,8 @@
     },
     {
       "name": "Atlassian",
-      "ats": "atlassian"
+      "ats": "atlassian",
+      "priority": true
     },
     {
       "name": "Apple",
@@ -473,12 +481,14 @@
     {
       "name": "PhonePe",
       "ats": "smartrecruiters",
-      "slug": "PHONEPELIMITED"
+      "slug": "PHONEPELIMITED",
+      "priority": true
     },
     {
       "name": "ServiceNow",
       "ats": "smartrecruiters",
-      "slug": "ServiceNow"
+      "slug": "ServiceNow",
+      "priority": true
     },
     {
       "name": "NielsenIQ",
@@ -526,7 +536,8 @@
     {
       "name": "Razorpay",
       "ats": "greenhouse",
-      "slug": "razorpaysoftwareprivatelimited"
+      "slug": "razorpaysoftwareprivatelimited",
+      "priority": true
     },
     {
       "name": "InMobi",
@@ -968,7 +979,40 @@
     {
       "name": "Freshworks",
       "ats": "smartrecruiters",
-      "slug": "Freshworks"
+      "slug": "Freshworks",
+      "priority": true
+    },
+    {
+      "name": "Slice",
+      "ats": "greenhouse",
+      "slug": "slice"
+    },
+    {
+      "name": "Observe.AI",
+      "ats": "greenhouse",
+      "slug": "observeai",
+      "priority": true
+    },
+    {
+      "name": "Atlan",
+      "ats": "ashby",
+      "slug": "atlan",
+      "priority": true
+    },
+    {
+      "name": "Ema",
+      "ats": "ashby",
+      "slug": "ema"
+    },
+    {
+      "name": "Whatfix",
+      "ats": "smartrecruiters",
+      "slug": "Whatfix"
+    },
+    {
+      "name": "Navi",
+      "ats": "ashby",
+      "slug": "navi"
     }
   ],
   "heartbeat": "daily",
