@@ -2,10 +2,10 @@ name: job-watcher
 
 on:
   schedule:
-    # Fires every 4 hours because GitHub drops or delays some scheduled runs. watcher.py skips a
-    # scheduled run if the last run was under min_gap_hours ago (config.json), so you get about 6 real runs a day.
+    # Fires every 2 hours because GitHub drops or delays some scheduled runs. watcher.py skips a
+    # scheduled run if the last run was under min_gap_hours ago (config.json), so you get about 4 real runs a day.
     # An odd minute avoids GitHub's busiest start times.
-    - cron: "7 */4 * * *"
+    - cron: "7 */2 * * *"
   workflow_dispatch:
     inputs:
       only:
