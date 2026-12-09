@@ -949,6 +949,26 @@
       "name": "Chainalysis",
       "ats": "lever",
       "slug": "chainalysis"
+    },
+    {
+      "name": "Coupang",
+      "ats": "greenhouse",
+      "slug": "coupang"
+    },
+    {
+      "name": "Fivetran",
+      "ats": "greenhouse",
+      "slug": "fivetran"
+    },
+    {
+      "name": "HighRadius",
+      "ats": "greenhouse",
+      "slug": "highradius"
+    },
+    {
+      "name": "Freshworks",
+      "ats": "smartrecruiters",
+      "slug": "Freshworks"
     }
   ],
   "heartbeat": "daily",
