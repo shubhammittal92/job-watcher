@@ -5,7 +5,7 @@ Run with: python test_matching.py   (no test framework needed)
 import json
 from pathlib import Path
 
-from filters import norm_key, score_job
+from filters import experience_verdict, norm_key, parse_experience, score_job
 from notifier import format_message
 
 CFG = json.loads((Path(__file__).parent / "config.json").read_text())
@@ -23,6 +23,53 @@ def test_score_strong_backend_job():
 def test_score_weak_unrelated_job():
     score, pct, skills = score_job("Salesforce Administrator", "Manage CRM dashboards and reports.", CFG)
     assert score < CFG["strong_match_min_score"], (score, skills)
+
+
+def test_experience_cap_strict_2_years():
+    # (req tuple) -> expected verdict label under the strict <=2 cap
+    cases = {
+        (0, 2): "fit",        # 0-2 yrs
+        (1, 2): "fit",        # 1-2 yrs
+        (2, 2): "fit",        # exactly 2
+        (0, 1): "fit",        # 0-1 yrs
+        (1, 3): "too_senior",  # 1-3 yrs -> upper bound 3 > 2, excluded
+        (2, 3): "too_senior",  # 2-3 yrs
+        (2, 4): "too_senior",  # 2-4 yrs
+        (3, 5): "too_senior",  # 3-5 yrs
+        (3, None): "too_senior",  # 3+ yrs
+        (2, None): "fit",     # 2+ yrs -> floor 2, allowed
+        None: "unknown",      # unspecified -> included as "not stated"
+    }
+    for req, expected in cases.items():
+        label, _ = experience_verdict(req, CFG)
+        assert label == expected, (req, label, expected)
+
+
+def test_experience_parsed_from_text_then_capped():
+    # end-to-end: parse a JD snippet, then apply the cap
+    snippets = {
+        "Looking for 1-3 years of experience in backend.": "too_senior",
+        "Requires 3-5 years of professional experience.": "too_senior",
+        "0-2 years of experience building web apps.": "fit",
+        "We want engineers with 1-2 years experience.": "fit",
+        "Great opportunity for new grads.": "unknown",   # no number stated
+    }
+    for text, expected in snippets.items():
+        req = parse_experience(text)
+        label, _ = experience_verdict(req, CFG)
+        assert label == expected, (text, req, label, expected)
+
+
+def test_unknown_experience_is_included():
+    assert experience_verdict(None, CFG)[0] == "unknown"
+    assert CFG.get("send_unknown_experience", True) is True
+
+
+def test_fit_slack_cannot_widen_cap():
+    # even if fit_slack were large, a 3-5 role must still be rejected
+    cfg = dict(CFG, fit_slack=10)
+    assert experience_verdict((3, 5), cfg)[0] == "too_senior"
+    assert experience_verdict((2, 3), cfg)[0] == "too_senior"
 
 
 def test_score_is_presence_not_frequency():
