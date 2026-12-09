@@ -12,10 +12,19 @@ VERDICT_ICON = {"fit": "OK fits", "stretch": "STRETCH", "unknown": "exp not stat
 
 def format_message(jobs, cfg):
     order = {"fit": 0, "unknown": 1, "stretch": 2}
-    jobs = sorted(jobs, key=lambda j: (j["loc_rank"], order.get(j["exp_label"], 3), j["company"]))
-    lines = [f"{len(jobs)} new job(s) (your exp: {cfg['my_years']:g} yrs):", ""]
+    jobs = sorted(jobs, key=lambda j: (0 if j.get("strong") else 1, -j.get("score", 0),
+                                       j["loc_rank"], order.get(j["exp_label"], 3), j["company"]))
+    strong_n = sum(1 for j in jobs if j.get("strong"))
+    head = f"{len(jobs)} new job(s)"
+    if strong_n:
+        head += f" -- {strong_n} strong match{'es' if strong_n != 1 else ''}"
+    head += f" (your exp: {cfg['my_years']:g} yrs):"
+    lines = [head, ""]
     for j in jobs:
-        lines.append(f"[{j['loc_label']}] {j['company']}: {j['title']}")
+        star = "\u2b50 " if j.get("strong") else ""
+        lines.append(f"{star}[{j['loc_label']}] {j['company']}: {j['title']}")
+        if j.get("match_skills"):
+            lines.append(f"  Match {j.get('match_pct', 0)}%: {', '.join(j['match_skills'])}")
         lines.append(f"  Exp: {j['exp_text']} -> {VERDICT_ICON.get(j['exp_label'], j['exp_label'])}")
         lines.append(f"  {j['url']}")
         lines.append("")
