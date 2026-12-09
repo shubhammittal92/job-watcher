@@ -24,7 +24,7 @@ def format_message(jobs, cfg):
         star = "\u2b50 " if j.get("strong") else ""
         lines.append(f"{star}[{j['loc_label']}] {j['company']}: {j['title']}")
         if j.get("match_skills"):
-            lines.append(f"  Match {j.get('match_pct', 0)}%: {', '.join(j['match_skills'])}")
+            lines.append(f"  Skill match {j.get('match_pct', 0)}%: {', '.join(j['match_skills'])}")
         lines.append(f"  Exp: {j['exp_text']} -> {VERDICT_ICON.get(j['exp_label'], j['exp_label'])}")
         lines.append(f"  {j['url']}")
         lines.append("")
