@@ -23,6 +23,80 @@
   "exclude_title_regex": "(\\bintern(ship)?s?\\b|\\bco-?op\\b|\\bsenior\\b|\\bsr\\.?\\b|(?<!technical )\\bstaff\\b|\\blead\\b|\\bprincipal\\b|distinguished|\\bsde[- ]?3\\b|\\bsde[- ]?iii\\b|\\biii\\b|engineer (3|iii)\\b|\\blevel 3\\b|\\bdirector\\b|\\bmanager\\b|\\barchitect\\b|\\bvp\\b|vice president|head of|\\bsdet\\b|in test|test engineer|\\bqa\\b|quality|data scientist|\\bsales\\b|security analyst|gpu|cuda|firmware|driver|embedded|autosar|vlsi|fpga|asic|silicon|hardware|automotive|drive ?os|tegra|kernel|mainframe|cobol|as400|\\.net|dotnet|\\bc#\\b|abap|sap basis|robotics|verification|developer advocate|developer technology|technical program|solutions? engineer|support engineer|\\bandroid\\b|\\bios\\b|\\bmobile\\b|python developer|python engineer)",
   "senior_title_regex": "(\\bsenior\\b|\\bsr\\b)",
   "fresher_desc_regex": "$^",
+  "strong_match_min_score": 10,
+  "skills": [
+    {
+      "name": "Java",
+      "weight": 5,
+      "match": [
+        "\\bjava\\b"
+      ]
+    },
+    {
+      "name": "Backend / REST APIs",
+      "weight": 5,
+      "match": [
+        "\\bback[- ]?end\\b",
+        "\\brest\\b",
+        "\\bapis?\\b",
+        "microservice"
+      ]
+    },
+    {
+      "name": "AWS / Cloud",
+      "weight": 5,
+      "match": [
+        "\\baws\\b",
+        "amazon web services",
+        "\\blambda\\b",
+        "\\bs3\\b",
+        "\\bec2\\b",
+        "\\bcloud\\b"
+      ]
+    },
+    {
+      "name": "Redis / Caching",
+      "weight": 4,
+      "match": [
+        "\\bredis\\b",
+        "elasticache",
+        "caching",
+        "\\bcache\\b"
+      ]
+    },
+    {
+      "name": "React / TypeScript",
+      "weight": 3,
+      "match": [
+        "\\breact\\b",
+        "typescript",
+        "\\bfront[- ]?end\\b"
+      ]
+    },
+    {
+      "name": "GenAI / Bedrock",
+      "weight": 3,
+      "match": [
+        "\\bllm\\b",
+        "generative ai",
+        "\\bgenai\\b",
+        "bedrock",
+        "\\brag\\b",
+        "\\bmcp\\b"
+      ]
+    },
+    {
+      "name": "SQL / Databases",
+      "weight": 2,
+      "match": [
+        "\\bsql\\b",
+        "dynamodb",
+        "postgres",
+        "mysql",
+        "\\bdatabase"
+      ]
+    }
+  ],
   "companies": [
     {
       "name": "Rubrik",
