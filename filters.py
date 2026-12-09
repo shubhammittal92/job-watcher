@@ -104,3 +104,49 @@ def experience_verdict(req, cfg):
     if lo <= me + cfg.get("stretch_years", 0):
         return "stretch", txt
     return "too_senior", txt
+
+
+# ---------- Relevance scoring (A) ----------
+def _compiled_skills(cfg):
+    out = []
+    for s in cfg.get("skills") or []:
+        pats = s.get("match") or [re.escape(s["name"].lower())]
+        out.append((s["name"], float(s.get("weight", 1)), re.compile("|".join(pats), re.I)))
+    return out
+
+
+def score_job(title, desc, cfg):
+    """Return (score, pct, matched_names): sum of weights of configured skills found in title+desc.
+
+    pct is score as a share of the total possible weight. Fully config-driven (config.json 'skills'),
+    so nothing about one person's resume is hardcoded here.
+    """
+    skills = _compiled_skills(cfg)
+    if not skills:
+        return 0.0, 0, []
+    text = (title or "") + "  " + (desc or "")
+    matched, score = [], 0.0
+    for name, weight, rx in skills:
+        if rx.search(text):
+            matched.append(name)
+            score += weight
+    total = sum(w for _, w, _ in skills) or 1
+    return score, round(100 * score / total), matched
+
+
+# ---------- Normalized de-duplication key (B) ----------
+_LEVEL_TOK = re.compile(r"\b(sr|senior|jr|junior|i|ii|iii|iv|v|1|2|3|4|l[1-9]|lvl|level|grade)\b", re.I)
+_NONWORD = re.compile(r"[^a-z0-9]+")
+
+
+def norm_key(company, title, loc_label):
+    """Stable role identity: company | level-stripped title | location.
+
+    A repost with a fresh ATS id collapses to the same key (no duplicate ping), while genuinely
+    different roles stay separate because the role words survive (e.g. 'backend engineer' vs
+    'frontend engineer'). The original ATS id and URL are kept on the job for traceability.
+    """
+    t = _LEVEL_TOK.sub(" ", (title or "").lower())
+    t = re.sub(r"\s+", " ", _NONWORD.sub(" ", t)).strip()
+    loc = re.sub(r"\s+", " ", _NONWORD.sub(" ", (loc_label or "").lower())).strip()
+    return f"{(company or '').lower()}|{t}|{loc}"
