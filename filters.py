@@ -135,18 +135,20 @@ def score_job(title, desc, cfg):
 
 
 # ---------- Normalized de-duplication key (B) ----------
-_LEVEL_TOK = re.compile(r"\b(sr|senior|jr|junior|i|ii|iii|iv|v|1|2|3|4|l[1-9]|lvl|level|grade)\b", re.I)
 _NONWORD = re.compile(r"[^a-z0-9]+")
 
 
-def norm_key(company, title, loc_label):
-    """Stable role identity: company | level-stripped title | location.
+def _canon(s):
+    return re.sub(r"\s+", " ", _NONWORD.sub(" ", (s or "").lower())).strip()
 
-    A repost with a fresh ATS id collapses to the same key (no duplicate ping), while genuinely
-    different roles stay separate because the role words survive (e.g. 'backend engineer' vs
-    'frontend engineer'). The original ATS id and URL are kept on the job for traceability.
+
+def norm_key(company, title, loc_label):
+    """Stable role identity: company | title | location, normalized for case/punctuation/whitespace only.
+
+    Purpose is to catch a TRUE repost -- the same posting returned with a fresh ATS id keeps its exact
+    title, so it collapses to the same key and does not ping twice. Seniority and level words are kept
+    on purpose, so 'Backend Engineer I' vs 'Backend Engineer II', or 'Backend Engineer' vs 'Senior
+    Backend Engineer' vs 'Backend Engineering Manager', stay distinct and are never merged. Different
+    cities stay distinct too. The original ATS id and URL remain on the job for traceability.
     """
-    t = _LEVEL_TOK.sub(" ", (title or "").lower())
-    t = re.sub(r"\s+", " ", _NONWORD.sub(" ", t)).strip()
-    loc = re.sub(r"\s+", " ", _NONWORD.sub(" ", (loc_label or "").lower())).strip()
-    return f"{(company or '').lower()}|{t}|{loc}"
+    return f"{_canon(company)}|{_canon(title)}|{_canon(loc_label)}"
