@@ -2,6 +2,25 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 10 Dec 2026, 11:52 AM IST - 9 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (7)
+
+- **Fivetran**: [Systems Engineer II - R&D Business Systems](https://www.fivetran.com/careers/job?gh_jid=8201478003) - Bengaluru - 2+ yrs
+- **HighRadius**: [Forward Deployed Engineer (AP)](https://www.highradius.com/about/careers-list/?gh_jid=7601743003) - Hyderabad - 2+ yrs
+- **Sigmoid**: [DataOps Engineer II](https://job-boards.greenhouse.io/sigmoid/jobs/8936113002) - Bengaluru - 2+ yrs
+- **Cohere Health**: [Business Intelligence Engineer](https://job-boards.greenhouse.io/coherehealth/jobs/7693133003) - Hyderabad - exp not stated
+- **OpenAI**: [Applied AI Engineer](https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a) - Bengaluru - exp not stated
+- **Pure Storage**: [Member of Technical Staff, Backend (Product Security) ](https://job-boards.greenhouse.io/purestorage/jobs/8273641) - Bengaluru - exp not stated
+- **Pure Storage**: [Member of Technical staff, Backend (Product Security)](https://job-boards.greenhouse.io/purestorage/jobs/8382538) - Bengaluru - exp not stated
+
+### Pune (2)
+
+- **Citi**: [Data Engineer](https://citi.eightfold.ai/careers/job/859038949114) - Pune - 2+ yrs
+- **Citi**: [Fullstack Software Engineer](https://citi.eightfold.ai/careers/job/859038737695) - Pune - exp not stated
+
+---
+
 ## 08 Dec 2026, 11:59 PM IST - 7 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (5)
