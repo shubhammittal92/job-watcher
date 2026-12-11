@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 11 Dec 2026, 11:37 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **LinkedIn**: [Software Engineer - Fullstack (GTM)](https://jobs.smartrecruiters.com/LinkedIn3/744000166598816) - Bengaluru - 2+ yrs
+
+---
+
 ## 11 Dec 2026, 07:03 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
