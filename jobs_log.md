@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 11 Dec 2026, 07:03 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Twilio**: [Software Engineer (L2), Applied Search](https://job-boards.greenhouse.io/twilio/jobs/8003041) - Remote (verify India eligibility) - 2+ yrs
+
+---
+
 ## 10 Dec 2026, 11:52 AM IST - 9 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (7)
