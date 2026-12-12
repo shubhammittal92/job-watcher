@@ -86,3 +86,26 @@ def strip_html(s):
 def http_text(url, timeout=25, tries=4):
     """GET a web page as text, with the same pacing/retry/diagnosis as http_json."""
     return _request(url, {"User-Agent": UA, "Accept": "text/html"}, None, timeout, tries, False)
+
+
+# --- Remote-board helpers (Remotive / RemoteOK / Himalayas) ------------------
+#
+# Aggregator boards carry jobs from everywhere. We only want roles an India-based
+# candidate may actually take, so each remote source keeps a job only when its
+# stated candidate location is India / Asia-Pacific / Worldwide / unrestricted,
+# and drops US-only, Europe-only, LATAM-only, single-foreign-country postings etc.
+#
+_REMOTE_INDIA_OK = re.compile(r"worldwide|anywhere|global|\bindia\b|\basia\b|apac|asia[- ]pacific", re.I)
+
+
+def india_remote_eligible(region):
+    """True if a remote role's candidate-location string allows an India-based applicant.
+
+    Empty / None is treated as 'no restriction' (worldwide) and therefore eligible.
+    """
+    r = (region or "").strip()
+    if not r:
+        return True
+    if re.search(r"\bemea\b", r, re.I):   # EMEA = Europe/Middle East/Africa, excludes India
+        return False
+    return bool(_REMOTE_INDIA_OK.search(r))
