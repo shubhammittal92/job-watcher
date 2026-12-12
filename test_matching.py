@@ -130,6 +130,15 @@ def test_format_message_flags_and_sorts_strong_first():
     assert "Skill match 56%: Java, AWS / Cloud, Backend / REST APIs" in msg
 
 
+def test_india_remote_eligibility():
+    from sources.common import india_remote_eligible
+    for ok in ["", "Worldwide", "Anywhere", "India", "Asia", "APAC", "Asia-Pacific", "Global"]:
+        assert india_remote_eligible(ok), ok
+    for no in ["USA", "US Only", "United States", "Canada Only", "Europe", "UK Only", "EMEA", "LATAM", "Sri Lanka"]:
+        assert not india_remote_eligible(no), no
+
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
