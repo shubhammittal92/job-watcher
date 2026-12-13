@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 13 Dec 2026, 09:32 PM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [PrettyWP — WordPress and React Developer](https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 13 Dec 2026, 07:35 AM IST - 2 new job(s)
 
 ### Remote (verify India eligibility) (2)
