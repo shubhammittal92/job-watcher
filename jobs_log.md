@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 13 Dec 2026, 07:35 AM IST - 2 new job(s)
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [Indeed — Software Engineer II](https://himalayas.app/companies/indeed-jobs/jobs/software-engineer-ii?utm_source=api) - Remote (verify India eligibility) - 2+ yrs
+- **Himalayas (remote)**: [Clera — AI Engineer, Core Product](https://himalayas.app/companies/clera/jobs/ai-engineer-core-product?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 12 Dec 2026, 03:03 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
