@@ -286,6 +286,7 @@ def evaluate(job, cfg):
         req = treq
     label, txt = experience_verdict(req, cfg)
     job["exp_label"], job["exp_text"] = label, txt
+    job["exp_min"] = req[0] if req else None
     if label == "unknown" and not cfg.get("send_unknown_experience", True):
         return False, "experience not stated"
     if label in ("too_senior", "too_junior"):
