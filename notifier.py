@@ -11,9 +11,19 @@ VERDICT_ICON = {"fit": "OK fits", "stretch": "STRETCH", "unknown": "exp not stat
 
 
 def format_message(jobs, cfg):
-    order = {"fit": 0, "unknown": 1, "stretch": 2}
-    jobs = sorted(jobs, key=lambda j: (0 if j.get("strong") else 1, -j.get("score", 0),
-                                       j["loc_rank"], order.get(j["exp_label"], 3), j["company"]))
+    me = cfg.get("my_years", 1)
+
+    def exp_tier(j):
+        """0 = at/below your level (best fit), 1 = not stated, 2 = stretch (min above you, e.g. 2+)."""
+        lo = j.get("exp_min")
+        if lo is None:
+            return 1
+        return 0 if lo <= me else 2
+
+    # Strong skill matches first; within each, roles at/below your experience rank above 2+ stretch
+    # roles; then by score, location, company.
+    jobs = sorted(jobs, key=lambda j: (0 if j.get("strong") else 1, exp_tier(j),
+                                       -j.get("score", 0), j["loc_rank"], j["company"]))
     strong_n = sum(1 for j in jobs if j.get("strong"))
     head = f"{len(jobs)} new job(s)"
     if strong_n:
@@ -25,7 +35,9 @@ def format_message(jobs, cfg):
         lines.append(f"{star}[{j['loc_label']}] {j['company']}: {j['title']}")
         if j.get("match_skills"):
             lines.append(f"  Skill match {j.get('match_pct', 0)}%: {', '.join(j['match_skills'])}")
-        lines.append(f"  Exp: {j['exp_text']} -> {VERDICT_ICON.get(j['exp_label'], j['exp_label'])}")
+        t = exp_tier(j)
+        fit_word = "fits your level" if t == 0 else ("exp not stated" if t == 1 else "stretch \u00b7 needs 2+")
+        lines.append(f"  Exp: {j['exp_text']} -> {fit_word}")
         lines.append(f"  {j['url']}")
         lines.append("")
     return "\n".join(lines)
