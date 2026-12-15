@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 15 Dec 2026, 10:37 AM IST - 2 new job(s)
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [CSG — Software Development Engineer I-2](https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Hire Hangar — Windows Endpoint Security Developer](https://himalayas.app/companies/hire-hangar/jobs/windows-endpoint-security-developer-5490244465?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 15 Dec 2026, 12:04 AM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
