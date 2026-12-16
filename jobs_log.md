@@ -2,6 +2,26 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 16 Dec 2026, 09:14 PM IST - 10 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (4)
+
+- **Duck Creek**: [Devops Engineer I](https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Mumbai-India/Software-Engineer-I_REQID55165-1) - Bengaluru - 2+ yrs
+- **LinkedIn**: [Software Engineer- Full stack (MSFT)](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) - Bengaluru - 2+ yrs
+- **Duck Creek**: [DevOps Engineer II](https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Mumbai-India/Software-Engineer-II_REQID55166-1) - Bengaluru - exp not stated
+- **Rockwell Automation**: [MDM Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/MDM-Engineer_R26-9317-1) - Hyderabad / Bengaluru / Noida / Pune - exp not stated
+
+### Pune (6)
+
+- **Deutsche Bank**: [Technical specialist- Backend Engineer (L3), AS](https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Margarpatta/Technical-specialist--Backend-Engineer--L3---AS_R0448756) - Pune - exp not stated
+- **TSYS (Global Payments)**: [Associate Software Engineer](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299) - Pune - exp not stated
+- **TSYS (Global Payments)**: [Associate Software Engineer](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075295) - Pune - exp not stated
+- **TSYS (Global Payments)**: [Associate Software Engineer](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075297) - Pune - exp not stated
+- **TSYS (Global Payments)**: [Associate Software Engineer](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075298-1) - Pune - exp not stated
+- **Veradigm**: [Web Developer](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Web-Developer_JR11177) - Pune - exp not stated
+
+---
+
 ## 15 Dec 2026, 10:37 AM IST - 2 new job(s)
 
 ### Remote (verify India eligibility) (2)
