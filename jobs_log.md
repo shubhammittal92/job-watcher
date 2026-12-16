@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 17 Dec 2026, 04:38 AM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Glean**: [Software Engineer - Support Tools ](https://job-boards.greenhouse.io/gleanwork/jobs/4536272005) - Bengaluru - 2+ yrs
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [UBQ Group — Python Finance Developer (100% Remote)](https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-7779478351?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 16 Dec 2026, 09:14 PM IST - 10 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (4)
