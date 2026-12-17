@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 17 Dec 2026, 06:29 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Pure Storage**: [Devops Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8476128) - Bengaluru - exp not stated
+
+---
+
 ## 17 Dec 2026, 11:18 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
