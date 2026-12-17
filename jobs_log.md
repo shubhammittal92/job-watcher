@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 18 Dec 2026, 05:15 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Akamai Technologies — Software Engineer II (ServiceNow Developer)](https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api) - Remote (verify India eligibility) - 2+ yrs
+
+---
+
 ## 17 Dec 2026, 06:29 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
