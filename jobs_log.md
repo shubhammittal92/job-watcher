@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 17 Dec 2026, 11:18 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Fusion Consulting — SAC UX Developer / Datasphere Developer](https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 17 Dec 2026, 04:38 AM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
