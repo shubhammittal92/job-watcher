@@ -2,6 +2,22 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 18 Dec 2026, 06:18 PM IST - 3 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Light & Wonder**: [Software Engineer](https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/Software-Engineer_R322626) - Bengaluru - exp not stated
+
+### Pune (1)
+
+- **Red Hat**: [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) - Pune - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **Motive**: [Salesforce Developer](https://job-boards.greenhouse.io/gomotive/jobs/8973848002) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 18 Dec 2026, 05:15 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
