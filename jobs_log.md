@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 19 Dec 2026, 05:17 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Wansom AI — AI Engineer (LLM Applications)](https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 19 Dec 2026, 12:30 AM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
