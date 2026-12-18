@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 19 Dec 2026, 12:30 AM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **BlackRock**: [Associate - Analytics Engineer, Workplace Data & Insights](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Associate--Data-Engineer-Workplace-Data---Insights_R266668) - Gurugram - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Invisible Technologies — Road Inspector / Civil Engineer – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 18 Dec 2026, 06:18 PM IST - 3 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
