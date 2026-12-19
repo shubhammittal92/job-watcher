@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 19 Dec 2026, 05:31 PM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [micro1 — Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 19 Dec 2026, 10:35 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
