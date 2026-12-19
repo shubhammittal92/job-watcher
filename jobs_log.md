@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 19 Dec 2026, 10:35 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Aqilea — AI Driven Creative Engineer](https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 19 Dec 2026, 05:17 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
