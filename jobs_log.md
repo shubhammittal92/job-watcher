@@ -2,6 +2,25 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 21 Dec 2026, 08:41 PM IST - 6 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (2)
+
+- **Apple**: [Software Development Engineer - Test](https://jobs.apple.com/en-in/details/200690088/software-development-engineer-test) - Hyderabad - exp not stated
+- **Scopely**: [	Software Engineer (Backend) - WWE Champions](https://job-boards.greenhouse.io/scopely/jobs/5501988008?gh_jid=5501988008) - Bengaluru - exp not stated
+
+### Pune (3)
+
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005297) - Pune - 2+ yrs
+- **Qualys**: [Software Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005295) - Pune - 2+ yrs
+- **Qualys**: [Site Reliability Engineer](https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Site-Reliability-Engineer_R0005076) - Pune - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Miratech — Junior DevOps Engineer](https://himalayas.app/companies/miratech/jobs/junior-devops-engineer?utm_source=api) - Remote (verify India eligibility) - 2+ yrs
+
+---
+
 ## 21 Dec 2026, 11:00 AM IST - 1 new job(s)
 
 ### Pune (1)
