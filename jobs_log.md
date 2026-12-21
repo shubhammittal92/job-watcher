@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 21 Dec 2026, 11:00 AM IST - 1 new job(s)
+
+### Pune (1)
+
+- **Coupa**: [Software Engineer](https://jobs.lever.co/coupa/48a09b56-9352-44ae-ae49-937b6af75def) - Pune - 2+ yrs
+
+---
+
 ## 20 Dec 2026, 02:48 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
