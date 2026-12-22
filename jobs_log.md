@@ -2,6 +2,16 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 22 Dec 2026, 12:13 PM IST - 3 new job(s)
+
+### Remote (verify India eligibility) (3)
+
+- **Himalayas (remote)**: [micro1 — Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api) - Remote (verify India eligibility) - 1+ yrs
+- **Himalayas (remote)**: [micro1 — Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api) - Remote (verify India eligibility) - 1+ yrs
+- **Himalayas (remote)**: [micro1 — Software Developer](https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api) - Remote (verify India eligibility) - 1+ yrs
+
+---
+
 ## 21 Dec 2026, 08:41 PM IST - 6 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (2)
