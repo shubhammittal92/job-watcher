@@ -2,6 +2,20 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 23 Dec 2026, 05:00 PM IST - 4 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **GitLab**: [Associate Data Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8924952002) - Bengaluru - exp not stated
+
+### Remote (verify India eligibility) (3)
+
+- **Himalayas (remote)**: [Danaher — Area Service Engineer - Delhi NCR](https://himalayas.app/companies/danaher/jobs/area-service-engineer-delhi-ncr?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Ergomed — Pigment Developer](https://himalayas.app/companies/ergomedplc/jobs/pigment-developer-5264606386?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [GP Strategies Corporation — IT Security Engineer](https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 22 Dec 2026, 12:13 PM IST - 3 new job(s)
 
 ### Remote (verify India eligibility) (3)
