@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 24 Dec 2026, 12:32 AM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (2)
+
+- **MongoDB**: [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) - Bengaluru - exp not stated
+- **MongoDB**: [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511228) - Gurugram - exp not stated
+
+---
+
 ## 23 Dec 2026, 05:00 PM IST - 4 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
