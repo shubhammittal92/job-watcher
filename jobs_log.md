@@ -2,6 +2,21 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 24 Dec 2026, 06:07 AM IST - 5 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (3)
+
+- **GE Vernova**: [Engineer - Platform NPI](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Hyderabad/Engineer---Platform-NPI_R5062740-2) - Hyderabad - exp not stated
+- **GE Vernova**: [Engineer - Platform NPI](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Hyderabad/Engineer---Platform-NPI_R5062741-1) - Hyderabad - exp not stated
+- **LPL Financial**: [Engineer II, Software Development](https://lplfinancial.wd1.myworkdayjobs.com/en-US/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054814) - Hyderabad - exp not stated
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [Photon Interactive UK Limited — Fullatack Developer| Offshore](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Photon Interactive UK Limited — ProdOps Engineer - Offshore](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/prodops-engineer-offshore?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 24 Dec 2026, 12:32 AM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (2)
