@@ -2,6 +2,19 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 24 Dec 2026, 10:57 PM IST - 3 new job(s)
+
+### Pune (1)
+
+- **Northern Trust**: [Analyst (Python) - Software Engineering](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Analyst---Software-Engineering_R159413-1) - Pune - exp not stated
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [Mercor — Audio Engineer - Fully Remote - AI Trainer](https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer?utm_source=api) - Remote (verify India eligibility) - 2+ yrs
+- **Himalayas (remote)**: [Eurofins — Infrastructure IT Network Engineer](https://himalayas.app/companies/eurofins/jobs/infrastructure-it-network-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 24 Dec 2026, 02:21 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
