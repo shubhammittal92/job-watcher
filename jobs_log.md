@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 25 Dec 2026, 04:25 AM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (2)
+
+- **Apple**: [Site Reliability Engineer](https://jobs.apple.com/en-in/details/200701540/site-reliability-engineer) - Bengaluru - 1-2 yrs
+- **Apple**: [Site Reliability Engineer](https://jobs.apple.com/en-in/details/200701539/site-reliability-engineer) - Bengaluru - 1-2 yrs
+
+---
+
 ## 24 Dec 2026, 10:57 PM IST - 3 new job(s)
 
 ### Pune (1)
