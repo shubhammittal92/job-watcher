@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 24 Dec 2026, 02:21 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Salesforce**: [Software Engineering, MTS (Backend)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272) - Hyderabad - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **RemoteOK (remote)**: [CrowdStrike — Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 24 Dec 2026, 06:07 AM IST - 5 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (3)
