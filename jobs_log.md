@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 27 Dec 2026, 05:12 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Quikchex — Ruby on Rails Engineer](https://himalayas.app/companies/quikchex/jobs/ruby-on-rails-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 25 Dec 2026, 04:25 AM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (2)
