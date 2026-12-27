@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 27 Dec 2026, 11:10 AM IST - 2 new job(s)
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [Mercor — Backend Engineer - AI Coding Agent](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api) - Remote (verify India eligibility) - 2+ yrs
+- **RemoteOK (remote)**: [SkyCell AG — Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 27 Dec 2026, 05:12 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
