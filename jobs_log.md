@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 28 Dec 2026, 11:48 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [InfraCloud — Spark Developer](https://himalayas.app/companies/infracloud/jobs/spark-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 28 Dec 2026, 05:34 AM IST - 3 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (3)
