@@ -2,6 +2,16 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 28 Dec 2026, 05:34 AM IST - 3 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (3)
+
+- **HPE**: [Network Security Engineer - Security Service Edge](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Network-Security-Engineer---Security-Service-Edge_1217587-2) - Bengaluru - exp not stated
+- **HPE**: [Networking Software Engineer – Data Plane](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Networking-Software-Engineer---Data-Plane_1219753-1) - Bengaluru - exp not stated
+- **HPE**: [Systems/Software Engineer II - Platforms Developer (MacSec, Timing, Optics)](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer-II---Platforms-Developer--MacSec--Timing--Optics-_1219454-2) - Bengaluru - exp not stated
+
+---
+
 ## 27 Dec 2026, 11:10 AM IST - 2 new job(s)
 
 ### Remote (verify India eligibility) (2)
