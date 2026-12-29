@@ -2,6 +2,26 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 29 Dec 2026, 06:10 PM IST - 10 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (2)
+
+- **BlackRock**: [Algo Engineer (Software Engineer), Municipals (PMG), Analyst](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Algo-Engineer--Software-Engineer---Municipals--PMG---Analyst_R267637) - Gurugram - exp not stated
+- **BlackRock**: [Platform Engineer (Software Engineer), Municipals, Analyst](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Platform-Engineer--Software-Engineer---Municipals---Analyst_R267635) - Gurugram - exp not stated
+
+### Remote (verify India eligibility) (8)
+
+- **Himalayas (remote)**: [Rezifi — AI Engineer Fresher](https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Backend Developer Fresher](https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Backend Node.js Developer](https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Frontend Developer Fresher](https://himalayas.app/companies/rezifi/jobs/fresher-react-js-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Full Stack Developer Fresher](https://himalayas.app/companies/rezifi/jobs/fresher-software-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Full Stack Node.js Developer](https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — Generative AI Developer](https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Rezifi — React.js Developer](https://himalayas.app/companies/rezifi/jobs/frontend-web-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 29 Dec 2026, 08:33 AM IST - 4 new job(s)
 
 ### Remote (verify India eligibility) (4)
