@@ -2,6 +2,17 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 29 Dec 2026, 08:33 AM IST - 4 new job(s)
+
+### Remote (verify India eligibility) (4)
+
+- **Himalayas (remote)**: [Capgemini Technology Services — FBS SAP PaPM Developer](https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-sap-papm-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [TECHFUND — AI Security Engineer](https://himalayas.app/companies/techfund/jobs/ai-security-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Yestonite LTD — Backend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **Himalayas (remote)**: [Yestonite LTD — Frontend Developer](https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 28 Dec 2026, 11:48 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
