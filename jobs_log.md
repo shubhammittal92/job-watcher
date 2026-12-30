@@ -2,6 +2,15 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 31 Dec 2026, 01:07 AM IST - 2 new job(s)
+
+### Remote (verify India eligibility) (2)
+
+- **Himalayas (remote)**: [Call a Human — AI Engineer](https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+- **RemoteOK (remote)**: [Neuroscale AI — Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 30 Dec 2026, 05:27 PM IST - 2 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
