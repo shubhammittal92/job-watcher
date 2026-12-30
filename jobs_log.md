@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 30 Dec 2026, 05:27 PM IST - 2 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Roche**: [Data Engineer Submission Data and Content Generation & Reuse (AIDCG) - Pharma R&D](https://roche.wd3.myworkdayjobs.com/en-US/Roche-ext/job/Hyderabad/Data-Engineer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119638-1) - Hyderabad - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Rackspace US, Inc. — Software Developer IV-IN](https://himalayas.app/companies/rackspace-us-inc/jobs/software-developer-iv-in?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 30 Dec 2026, 08:16 AM IST - 1 new job(s)
 
 ### Remote (verify India eligibility) (1)
