@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 30 Dec 2026, 08:16 AM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Walmart - Internal — (IND) Software Engineer II](https://himalayas.app/companies/walmart-com/jobs/ind-software-engineer-ii?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 29 Dec 2026, 06:10 PM IST - 10 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (2)
