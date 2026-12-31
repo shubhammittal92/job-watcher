@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 31 Dec 2026, 03:03 PM IST - 1 new job(s)
+
+### Hyderabad / Bengaluru / Gurugram / Noida (1)
+
+- **Visa**: [SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1) - Bengaluru - exp not stated
+
+---
+
 ## 31 Dec 2026, 01:07 AM IST - 2 new job(s)
 
 ### Remote (verify India eligibility) (2)
