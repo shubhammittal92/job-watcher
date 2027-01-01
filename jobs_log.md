@@ -2,6 +2,18 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 01 Jan 2027, 10:23 PM IST - 2 new job(s)
+
+### Pune (1)
+
+- **Mastercard**: [Software Engineer II (Performance Engineering, Dynatrace, Splunk, Jmeter, Java)](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer-II--Performance-Engineering--Dynatrace--Splunk--Jmeter--Java-_R-293225) - Pune - exp not stated
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [micro1 — Godot Game Developer](https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 31 Dec 2026, 03:03 PM IST - 1 new job(s)
 
 ### Hyderabad / Bengaluru / Gurugram / Noida (1)
