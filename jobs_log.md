@@ -2,6 +2,14 @@
 
 Newest run first. Each section lists the NEW openings found in that run.
 
+## 02 Jan 2027, 07:14 PM IST - 1 new job(s)
+
+### Remote (verify India eligibility) (1)
+
+- **Himalayas (remote)**: [Vigilbase — Cloudflare Security Engineer, Asia](https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api) - Remote (verify India eligibility) - exp not stated
+
+---
+
 ## 01 Jan 2027, 10:23 PM IST - 2 new job(s)
 
 ### Pune (1)
